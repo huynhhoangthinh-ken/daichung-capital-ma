@@ -104,10 +104,13 @@ export const ContactAndFooter: React.FC<ContactAndFooterProps> = ({
                     <Mail className="h-3.5 w-3.5 dcc-text-gold" />
                     mandates@daichung.capital
                   </span>
-                  <span className="inline-flex items-center gap-1.5">
+                  <a
+                    href="tel:0906060036"
+                    className="inline-flex items-center gap-1.5 hover:opacity-80 transition-opacity"
+                  >
                     <Phone className="h-3.5 w-3.5 dcc-text-gold" />
-                    +84 (0) 28 3888 9999
-                  </span>
+                    0906060036
+                  </a>
                 </div>
               </div>
             </div>
