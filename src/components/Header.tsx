@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Globe, Lock, Menu, Monitor, Moon, PlusCircle, Sun, X } from 'lucide-react';
+import { Globe, Lock, Menu, Monitor, Moon, Newspaper, PlusCircle, Sun, X } from 'lucide-react';
 import { Language, ResolvedTheme, ThemePreference } from '../types/ma';
 import { UIStrings } from '../i18n/translations';
 import { BrandLogo } from './BrandLogo';
@@ -11,6 +11,8 @@ interface HeaderProps {
   resolvedTheme: ResolvedTheme;
   setThemePref: (pref: ThemePreference) => void;
   t: UIStrings;
+  activeView: 'home' | 'news';
+  onNavigate: (view: 'home' | 'news', anchor?: string) => void;
   onOpenDeployModal: () => void;
 }
 
@@ -27,6 +29,8 @@ export const Header: React.FC<HeaderProps> = ({
   resolvedTheme,
   setThemePref,
   t,
+  activeView,
+  onNavigate,
   onOpenDeployModal,
 }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -139,28 +143,89 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Main Navigation Row */}
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-        <a href="#" className="focus:outline-none">
+        <a
+          href="#"
+          onClick={(e) => {
+            e.preventDefault();
+            onNavigate('home');
+          }}
+          className="focus:outline-none"
+        >
           <BrandLogo subtitle={t.brandSub} />
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden xl:flex items-center gap-7 text-[13.5px] font-medium dcc-text-secondary">
-          <a href="#pipeline" className="hover:opacity-75 transition-opacity">
+        <nav className="hidden xl:flex items-center gap-6 text-[13.5px] font-medium dcc-text-secondary">
+          <a
+            href="#pipeline"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'pipeline');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.pipeline}
           </a>
-          <a href="#advisory" className="hover:opacity-75 transition-opacity">
+          <a
+            href="#advisory"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'advisory');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.advisory}
           </a>
-          <a href="#process" className="hover:opacity-75 transition-opacity">
+          <a
+            href="#process"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'process');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.process}
           </a>
-          <a href="#ecosystem" className="hover:opacity-75 transition-opacity">
+          <a
+            href="#ecosystem"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'ecosystem');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.ecosystem}
           </a>
-          <a href="#tombstones" className="hover:opacity-75 transition-opacity">
+          <a
+            href="#tombstones"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'tombstones');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.tombstones}
           </a>
-          <a href="#contact" className="hover:opacity-75 transition-opacity">
+          <button
+            type="button"
+            onClick={() => onNavigate('news')}
+            className={`cursor-pointer inline-flex items-center gap-1.5 rounded-full px-3 py-1 transition-all ${
+              activeView === 'news'
+                ? 'dcc-badge-gold font-semibold'
+                : 'hover:opacity-80 dcc-text-gold font-semibold'
+            }`}
+          >
+            <Newspaper className="h-3.5 w-3.5" />
+            <span>{t.nav.news}</span>
+          </button>
+          <a
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'contact');
+            }}
+            className="hover:opacity-75 transition-opacity"
+          >
             {t.nav.contact}
           </a>
         </nav>
@@ -178,6 +243,10 @@ export const Header: React.FC<HeaderProps> = ({
 
           <a
             href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'contact');
+            }}
             className="inline-flex items-center gap-1.5 rounded-lg bg-gold-gradient px-4 py-2 text-xs font-semibold shadow-[0_4px_20px_rgba(201,164,97,0.25)] transition-all"
           >
             <Lock className="h-3.5 w-3.5" />
@@ -203,22 +272,81 @@ export const Header: React.FC<HeaderProps> = ({
           style={{ backgroundColor: 'var(--bg-surface)' }}
         >
           <div className="flex flex-col space-y-3 text-sm dcc-text-primary">
-            <a href="#pipeline" onClick={() => setMobileOpen(false)} className="py-1">
+            <a
+              href="#pipeline"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'pipeline');
+              }}
+              className="py-1"
+            >
               {t.nav.pipeline}
             </a>
-            <a href="#advisory" onClick={() => setMobileOpen(false)} className="py-1">
+            <a
+              href="#advisory"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'advisory');
+              }}
+              className="py-1"
+            >
               {t.nav.advisory}
             </a>
-            <a href="#process" onClick={() => setMobileOpen(false)} className="py-1">
+            <a
+              href="#process"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'process');
+              }}
+              className="py-1"
+            >
               {t.nav.process}
             </a>
-            <a href="#ecosystem" onClick={() => setMobileOpen(false)} className="py-1">
+            <a
+              href="#ecosystem"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'ecosystem');
+              }}
+              className="py-1"
+            >
               {t.nav.ecosystem}
             </a>
-            <a href="#tombstones" onClick={() => setMobileOpen(false)} className="py-1">
+            <a
+              href="#tombstones"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'tombstones');
+              }}
+              className="py-1"
+            >
               {t.nav.tombstones}
             </a>
-            <a href="#contact" onClick={() => setMobileOpen(false)} className="py-1">
+            <button
+              type="button"
+              onClick={() => {
+                setMobileOpen(false);
+                onNavigate('news');
+              }}
+              className="cursor-pointer py-1.5 text-left inline-flex items-center gap-2 font-semibold dcc-text-gold"
+            >
+              <Newspaper className="h-4 w-4" />
+              <span>{t.nav.news} (20)</span>
+            </button>
+            <a
+              href="#contact"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileOpen(false);
+                onNavigate('home', 'contact');
+              }}
+              className="py-1"
+            >
               {t.nav.contact}
             </a>
           </div>

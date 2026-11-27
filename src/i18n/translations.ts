@@ -8,6 +8,7 @@ export interface UIStrings {
     process: string;
     ecosystem: string;
     tombstones: string;
+    news: string;
     contact: string;
     deployProduct: string;
     investorPortal: string;
@@ -202,6 +203,7 @@ export const TRANSLATIONS: Record<Language, UIStrings> = {
       process: 'Quy trình 5 Bước',
       ecosystem: 'Hệ sinh thái',
       tombstones: 'Thương vụ',
+      news: 'Tin tức M&A',
       contact: 'Liên hệ Độc quyền',
       deployProduct: 'Đăng tải Sản phẩm M&A',
       investorPortal: 'Data Room (VDR)',
@@ -560,6 +562,7 @@ export const TRANSLATIONS: Record<Language, UIStrings> = {
       process: '5-Stage Process',
       ecosystem: 'Ecosystem',
       tombstones: 'Track Record',
+      news: 'M&A News',
       contact: 'Private Mandate',
       deployProduct: 'Deploy M&A Mandate',
       investorPortal: 'Data Room (VDR)',
@@ -918,6 +921,7 @@ export const TRANSLATIONS: Record<Language, UIStrings> = {
       process: '五步标准流程',
       ecosystem: '资本生态圈',
       tombstones: '历史交割业绩',
+      news: '并购资讯',
       contact: '专属委托通道',
       deployProduct: '发布并购产品',
       investorPortal: '虚拟数据室 (VDR)',

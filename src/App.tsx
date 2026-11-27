@@ -10,10 +10,23 @@ import { AdvisoryAndProcessSection } from './components/AdvisoryAndProcessSectio
 import { ContactAndFooter } from './components/ContactAndFooter';
 import { DealDetailModal } from './components/DealDetailModal';
 import { DeployMandateModal } from './components/DeployMandateModal';
+import { NewsSection } from './components/NewsSection';
 
 const STORAGE_LANG_KEY = 'dcc_lang_pref';
 const STORAGE_THEME_KEY = 'dcc_theme_pref';
 const STORAGE_CUSTOM_DEALS_KEY = 'dcc_custom_mandates_v1';
+
+function parseNewsHash(): { view: 'home' | 'news'; slug: string | null } {
+  if (typeof window === 'undefined') return { view: 'home', slug: null };
+  const hash = window.location.hash || '';
+  if (hash === '#news' || hash === '#news/') {
+    return { view: 'news', slug: null };
+  }
+  if (hash.startsWith('#news/')) {
+    return { view: 'news', slug: decodeURIComponent(hash.slice('#news/'.length)) || null };
+  }
+  return { view: 'home', slug: null };
+}
 
 function getSystemTheme(): ResolvedTheme {
   if (typeof window !== 'undefined' && window.matchMedia) {
@@ -79,6 +92,49 @@ export const App: React.FC = () => {
   const [deployOpen, setDeployOpen] = useState(false);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
+  const initialRoute = parseNewsHash();
+  const [activeView, setActiveView] = useState<'home' | 'news'>(initialRoute.view);
+  const [selectedNewsSlug, setSelectedNewsSlug] = useState<string | null>(initialRoute.slug);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      const parsed = parseNewsHash();
+      setActiveView(parsed.view);
+      setSelectedNewsSlug(parsed.slug);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const handleNavigate = (view: 'home' | 'news', anchor?: string) => {
+    if (view === 'news') {
+      setActiveView('news');
+      setSelectedNewsSlug(null);
+      window.history.pushState(null, '', '#news');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    setActiveView('home');
+    setSelectedNewsSlug(null);
+    if (anchor) {
+      window.history.pushState(null, '', `#${anchor}`);
+      setTimeout(() => {
+        document.getElementById(anchor)?.scrollIntoView({ behavior: 'smooth' });
+      }, 40);
+    } else {
+      window.history.pushState(null, '', '#');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const handleSelectArticle = (slug: string | null) => {
+    setActiveView('news');
+    setSelectedNewsSlug(slug);
+    window.history.pushState(null, '', slug ? `#news/${encodeURIComponent(slug)}` : '#news');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const setLang = (next: Language) => {
     setLangState(next);
     localStorage.setItem(STORAGE_LANG_KEY, next);
@@ -124,31 +180,45 @@ export const App: React.FC = () => {
         resolvedTheme={resolvedTheme}
         setThemePref={setThemePref}
         t={t}
+        activeView={activeView}
+        onNavigate={handleNavigate}
         onOpenDeployModal={() => setDeployOpen(true)}
       />
 
       <main className="flex-1">
-        <HeroSection
-          lang={lang}
-          t={t}
-          featuredDeals={mandates}
-          onSelectDeal={(deal) => handleSelectDeal(deal, 'overview')}
-        />
+        {activeView === 'news' ? (
+          <NewsSection
+            lang={lang}
+            selectedSlug={selectedNewsSlug}
+            onSelectArticle={handleSelectArticle}
+            onBackHome={() => handleNavigate('home')}
+            onGoToContact={() => handleNavigate('home', 'contact')}
+          />
+        ) : (
+          <>
+            <HeroSection
+              lang={lang}
+              t={t}
+              featuredDeals={mandates}
+              onSelectDeal={(deal) => handleSelectDeal(deal, 'overview')}
+            />
 
-        <DealPipelineSection
-          lang={lang}
-          resolvedTheme={resolvedTheme}
-          t={t}
-          mandates={mandates}
-          onSelectMandate={handleSelectDeal}
-          onOpenDeployModal={() => setDeployOpen(true)}
-        />
+            <DealPipelineSection
+              lang={lang}
+              resolvedTheme={resolvedTheme}
+              t={t}
+              mandates={mandates}
+              onSelectMandate={handleSelectDeal}
+              onOpenDeployModal={() => setDeployOpen(true)}
+            />
 
-        <AdvisoryAndProcessSection
-          lang={lang}
-          t={t}
-          tombstones={CLOSED_TOMBSTONES}
-        />
+            <AdvisoryAndProcessSection
+              lang={lang}
+              t={t}
+              tombstones={CLOSED_TOMBSTONES}
+            />
+          </>
+        )}
 
         <ContactAndFooter
           lang={lang}

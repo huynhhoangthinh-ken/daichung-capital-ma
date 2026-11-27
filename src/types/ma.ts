@@ -71,3 +71,47 @@ export interface ClosedTombstone {
   corridor: string;
   description: LocalizedText;
 }
+
+export type NewsRegion = 'all' | 'vietnam' | 'international';
+
+export type NewsCategory =
+  | 'all'
+  | 'real_estate'
+  | 'banking_finance'
+  | 'tech_ai'
+  | 'energy_infra'
+  | 'healthcare'
+  | 'consumer_industrial';
+
+export interface NewsArticleSection {
+  heading: LocalizedText;
+  body: LocalizedText;
+}
+
+export interface NewsExpertAnalysis {
+  thesis: LocalizedText;
+  valuationAndStructure: LocalizedText;
+  synergyAndRisks: LocalizedText;
+  dccTakeaway: LocalizedText;
+}
+
+export interface NewsArticle {
+  id: string;
+  slug: string;
+  region: Exclude<NewsRegion, 'all'>;
+  category: Exclude<NewsCategory, 'all'>;
+  publishedDate: string;
+  readTimeMin: number;
+  dealValue: string;
+  acquirer: string;
+  target: string;
+  dealStatus: LocalizedText;
+  officialSource: string;
+  featured?: boolean;
+  title: LocalizedText;
+  seoDescription: LocalizedText;
+  seoKeywords: string[];
+  excerpt: LocalizedText;
+  sections: NewsArticleSection[];
+  expertAnalysis: NewsExpertAnalysis;
+}
