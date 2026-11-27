@@ -100,10 +100,13 @@ export const ContactAndFooter: React.FC<ContactAndFooterProps> = ({
                   {t.contact.confidentialPromiseDesc}
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4 text-xs font-mono-finance dcc-text-secondary">
-                  <span className="inline-flex items-center gap-1.5">
+                  <a
+                    href="mailto:ceo@daichungproperties.com"
+                    className="inline-flex items-center gap-1.5 hover:opacity-80 transition-opacity"
+                  >
                     <Mail className="h-3.5 w-3.5 dcc-text-gold" />
-                    mandates@daichung.capital
-                  </span>
+                    ceo@daichungproperties.com
+                  </a>
                   <a
                     href="tel:0906060036"
                     className="inline-flex items-center gap-1.5 hover:opacity-80 transition-opacity"
