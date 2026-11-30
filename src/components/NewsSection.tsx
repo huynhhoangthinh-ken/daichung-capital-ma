@@ -47,6 +47,16 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
   const [query, setQuery] = useState('');
   const [copied, setCopied] = useState(false);
 
+  const totalCount = MA_NEWS_ARTICLES.length;
+  const vnCount = useMemo(
+    () => MA_NEWS_ARTICLES.filter((a) => a.region === 'vietnam').length,
+    []
+  );
+  const globalCount = useMemo(
+    () => MA_NEWS_ARTICLES.filter((a) => a.region === 'international').length,
+    []
+  );
+
   const selectedArticle: NewsArticle | null = useMemo(() => {
     if (!selectedSlug) return null;
     return MA_NEWS_ARTICLES.find((a) => a.slug === selectedSlug) ?? null;
@@ -101,7 +111,7 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
         metaDesc.setAttribute(
           'content',
           lang === 'vi'
-            ? 'Cập nhật 20 thương vụ M&A Việt Nam và Quốc tế nổi bật nhất năm 2026 theo nguồn chính thống kèm đánh giá chuyên sâu định chế từ DaiChungCapital.'
+            ? `Cập nhật ${totalCount} thương vụ M&A Việt Nam và Quốc tế nổi bật nhất năm 2026 theo nguồn chính thống kèm đánh giá chuyên sâu định chế từ DaiChungCapital.`
             : DEFAULT_DESC
         );
       }
@@ -122,14 +132,14 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
         eyebrow: 'M&A INTELLIGENCE DESK · 2026 EDITION',
         title: 'Vietnam & Global M&A Deal Intelligence 2026',
         subtitle:
-          '20 officially reported 2026 M&A transactions across Vietnam and global capital markets—paired with institutional-grade valuation, structuring, and synergy analysis from DaiChungCapital.',
+          `${totalCount} officially reported 2026 M&A transactions across Vietnam and global capital markets—paired with institutional-grade valuation, structuring, and synergy analysis from DaiChungCapital.`,
         backHome: 'Back to Home',
-        backList: 'Back to All 20 M&A Briefings',
+        backList: `Back to All ${totalCount} M&A Briefings`,
         searchPlaceholder: 'Search deals, acquirers, targets, sectors (e.g. SpaceX, VinFast, BIDV, Sanofi)...',
         regions: {
-          all: 'All Markets (20)',
-          vietnam: 'Vietnam (10)',
-          international: 'Global (10)',
+          all: `All Markets (${totalCount})`,
+          vietnam: `Vietnam (${vnCount})`,
+          international: `Global (${globalCount})`,
         },
         categories: {
           all: 'All Sectors',
@@ -171,14 +181,14 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
         eyebrow: '并购情报与投行研报 · 2026年度专刊',
         title: '2026年越南及全球重磅并购（M&A）动态与深度点评',
         subtitle:
-          '精选2026年20宗越南及国际权威媒体披露的标志性并购案例，由DaiChungCapital投行团队提供机构级估值、交易架构与协同风控点评。',
+          `精选2026年${totalCount}宗越南及国际权威媒体披露的标志性并购案例，由DaiChungCapital投行团队提供机构级估值、交易架构与协同风控点评。`,
         backHome: '返回首页',
-        backList: '返回全部20篇并购研报',
+        backList: `返回全部${totalCount}篇并购研报`,
         searchPlaceholder: '搜索交易方、标的、行业关键词（如 SpaceX, VinFast, BIDV, Sanofi）...',
         regions: {
-          all: '全部市场 (20)',
-          vietnam: '越南市场 (10)',
-          international: '国际市场 (10)',
+          all: `全部市场 (${totalCount})`,
+          vietnam: `越南市场 (${vnCount})`,
+          international: `国际市场 (${globalCount})`,
         },
         categories: {
           all: '全部行业',
@@ -218,14 +228,14 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
       eyebrow: 'M&A INTELLIGENCE DESK · CẬP NHẬT CHÍNH THỐNG 2026',
       title: 'Tin tức & Đánh giá Chuyên sâu Thương vụ M&A 2026',
       subtitle:
-        'Tổng hợp 20 thương vụ M&A Việt Nam và Quốc tế nổi bật nhất năm 2026 từ nguồn báo chí – định chế chính thống (Reuters, Bloomberg, VIR, Grant Thornton, Freshfields, CafeF, VnEconomy) kèm góc nhìn phân tích định giá & cấu trúc giao dịch cao cấp từ DaiChungCapital.',
+        `Tổng hợp ${totalCount} thương vụ M&A Việt Nam và Quốc tế nổi bật nhất năm 2026 từ nguồn báo chí – định chế chính thống (Reuters, Bloomberg, VIR, Grant Thornton, Freshfields, CafeF, VnEconomy) kèm góc nhìn phân tích định giá & cấu trúc giao dịch cao cấp từ DaiChungCapital.`,
       backHome: 'Quay lại Trang chủ',
-      backList: 'Quay lại danh sách 20 bài M&A 2026',
+      backList: `Quay lại danh sách ${totalCount} bài M&A 2026`,
       searchPlaceholder: 'Tìm kiếm thương vụ, bên mua, mục tiêu, ngành (VD: VinFast, BIDV, SpaceX, Sanofi)...',
       regions: {
-        all: 'Tất cả (20)',
-        vietnam: 'Việt Nam (10)',
-        international: 'Quốc tế (10)',
+        all: `Tất cả (${totalCount})`,
+        vietnam: `Việt Nam (${vnCount})`,
+        international: `Quốc tế (${globalCount})`,
       },
       categories: {
         all: 'Tất cả lĩnh vực',
@@ -569,7 +579,7 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
 
           <span className="inline-flex items-center gap-1.5 rounded-full dcc-badge-gold px-3 py-1 text-[11px] font-mono-finance font-semibold">
             <Newspaper className="h-3.5 w-3.5" />
-            <span>20 VERIFIED 2026 M&A BRIEFINGS</span>
+            <span>{totalCount} VERIFIED 2026 M&A BRIEFINGS</span>
           </span>
         </div>
 

@@ -813,4 +813,248 @@ export const VIETNAM_NEWS_2026: NewsArticle[] = [
       },
     },
   },
+  {
+    id: 'vn-11',
+    slug: 'kokuyo-nhat-ban-thau-tom-100-thien-long-an-thinh-co-dong-lon-nhat-thien-long-2026',
+    region: 'vietnam',
+    category: 'consumer_industrial',
+    publishedDate: '2026-11-30',
+    readTimeMin: 6,
+    dealValue: 'Undisclosed (Control Buyout)',
+    acquirer: 'Kokuyo Group (Japan)',
+    target: 'Thien Long An Thinh Investment JSC (Largest Shareholder of Thien Long Group - TLG)',
+    dealStatus: {
+      vi: 'Đã công bố thỏa thuận (Tháng 11/2026)',
+      en: 'Agreement Announced (Nov 2026)',
+      zh: '已宣布协议（2026年11月）',
+    },
+    officialSource: 'Vietnam Investment Review (VIR) · Grant Thornton Vietnam',
+    featured: true,
+    title: {
+      vi: 'Kokuyo Group (Nhật Bản) thâu tóm 100% Thiên Long An Thịnh: Chiến lược M&A kiểm soát doanh nghiệp đầu ngành văn phòng phẩm Việt Nam',
+      en: 'Japan’s Kokuyo Group Moves for 100% Control of Thien Long An Thinh: Landmark HoldCo Buyout in Vietnam Consumer Manufacturing',
+      zh: '日本国誉集团（Kokuyo）拟全资收购天龙安盛：控股越南文具龙头企业天龙集团的经典架构',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu M&A thương vụ Tập đoàn Kokuyo (Nhật Bản) mua lại 100% Thiên Long An Thịnh – cổ đông lớn nhất Tập đoàn Thiên Long (TLG) tháng 11/2026.',
+      en: 'Institutional M&A analysis of Kokuyo Group’s November 2026 acquisition of Thien Long An Thinh, the controlling shareholder of Vietnam’s leading stationery maker Thien Long Group (TLG).',
+      zh: '深度解析2026年11月日本国誉集团全资收购天龙集团最大股东天龙安盛的控股型并购逻辑与估值启示。',
+    },
+    seoKeywords: ['Kokuyo Thiên Long 2026', 'M&A Việt Nam tháng 11 2026', 'Thiên Long An Thịnh', 'vốn Nhật Bản M&A', 'HoldCo Buyout'],
+    excerpt: {
+      vi: 'Động thái Tập đoàn Kokuyo (Nhật Bản) tiến tới sở hữu toàn bộ Thiên Long An Thịnh – pháp nhân nắm cổ phần chi phối tại Thiên Long (TLG) – trở thành thương vụ tiêu điểm của dòng vốn chiến lược Nhật Bản cuối năm 2026.',
+      en: 'Kokuyo Group’s move to become sole owner of Thien Long An Thinh—the largest shareholder of listed stationery leader Thien Long Group (TLG)—headlines Japanese strategic M&A in Vietnam in late 2026.',
+      zh: '日本国誉集团推进全资收购越南上市文具龙头天龙集团（TLG）第一大股东天龙安盛，成为2026年底日资战略并购的标杆案例。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Cú bắt tay chiến lược giữa hai biểu tượng văn phòng phẩm Nhật – Việt',
+          en: '1. Strategic Convergence of Japan and Vietnam’s Premier Stationery Leaders',
+          zh: '1. 日越两大文具与办公用品领军企业的战略合流',
+        },
+        body: {
+          vi: 'Theo Vietnam Investment Review (VIR) tháng 11/2026, Tập đoàn Kokuyo (Nhật Bản) đã xúc tiến thương vụ trở thành chủ sở hữu duy nhất của CTCP Đầu tư Thiên Long An Thịnh – cổ đông lớn nhất tại CTCP Tập đoàn Thiên Long (HOSE: TLG). Đây là bước tiến tiếp nối làn sóng doanh nghiệp Nhật Bản ưu tiên mua cổ phần chi phối tại các doanh nghiệp sản xuất – tiêu dùng đầu ngành Việt Nam có hệ thống phân phối sâu rộng và dòng tiền đều đặn.',
+          en: 'As reported by Vietnam Investment Review (VIR) in November 2026, Japan’s Kokuyo Group advanced a transaction to take 100% ownership of Thien Long An Thinh, the anchor shareholder of Thien Long Group (HOSE: TLG). The deal highlights Japanese strategics’ preference for controlling stakes in cash-generative Vietnamese consumer-manufacturing champions.',
+          zh: '据《越南投资评论》(VIR)2026年11月报道，日本国誉集团推进全资收购天龙集团（HOSE: TLG）最大股东天龙安盛。该交易印证了日本产业买方在越南高度聚焦“强现金流+全国渠道壁垒”消费制造龙头的并购偏好。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Ý nghĩa đối với chuỗi cung ứng ASEAN và xuất khẩu OEM/ODM',
+          en: '2. ASEAN Supply-Chain Integration & Regional Distribution Upside',
+          zh: '2. 东盟供应链整合与区域分销协同价值',
+        },
+        body: {
+          vi: 'Thiên Long sở hữu mạng lưới phân phối phủ khắp 63 tỉnh thành Việt Nam cùng năng lực sản xuất quy mô lớn đạt chuẩn xuất khẩu sang hơn 70 quốc gia. Khi tích hợp vào hệ sinh thái thiết kế – thương hiệu cao cấp của Kokuyo, thực thể hợp nhất có thể mở rộng mạnh phân khúc văn phòng phẩm cao cấp (premiumization) tại Đông Nam Á và tối ưu chi phí sản xuất khu vực.',
+          en: 'Thien Long commands a nationwide distribution moat across Vietnam and export-grade manufacturing serving 70+ countries. Integrating Kokuyo’s premium design IP and regional footprint unlocks cross-selling, margin expansion, and ASEAN manufacturing optimization.',
+          zh: '天龙集团拥有覆盖越南全国的成熟分销网络及出口70余国的制造能力。与国誉的高端产品研发和品牌矩阵结合后，有望显著提升东南亚市场的高端化溢价与供应链成本优势。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thương vụ chứng minh sức hấp dẫn vượt trội của "tài sản thương hiệu quốc gia có dòng tiền thực": thay vì tự xây dựng kênh phân phối mất 10–15 năm, tập đoàn Nhật chấp nhận trả phí kiểm soát (control premium) để sở hữu ngay vị thế dẫn đầu thị trường.',
+        en: 'Validates the enduring premium commanded by Vietnam’s cash-generative national consumer brands: Japanese strategics willingly pay a control premium to bypass a decade of organic distribution building.',
+        zh: '充分印证越南本土高现金流国民消费品牌的稀缺溢价：日资产业巨头宁愿支付控制权溢价，以直接获取十余年沉淀的渠道护城河。',
+      },
+      valuationAndStructure: {
+        vi: 'Cấu trúc mua lại 100% công ty nắm giữ cổ phần (HoldCo Buyout) giúp bên mua giao dịch gọn gàng với nhóm cổ đông sáng lập ở tầng trên, giảm thiểu biến động giá cổ phiếu trên sàn HOSE trong giai đoạn đàm phán, đồng thời mở đường cho việc hợp nhất quản trị tại công ty niêm yết.',
+        en: 'Executing a 100% HoldCo buyout streamlines negotiations with founding shareholders while minimizing public-market price leakage on HOSE prior to formal governance integration.',
+        zh: '采用“顶层控股公司100%收购”（HoldCo Buyout）架构，可与创始家族高效闭门谈判，降低二级市场股价异动风险，同时为后续上市公司治理整合铺平道路。',
+      },
+      synergyAndRisks: {
+        vi: 'Cộng hưởng rõ nét về R&D sản phẩm cao cấp, mua sắm nguyên liệu chung và xuất khẩu vào hệ thống bán lẻ Nhật Bản. Rủi ro trọng yếu nằm ở việc tuân thủ quy định chào mua công khai gián tiếp (indirect tender offer), giữ chân đội ngũ điều hành bản địa và duy trì bản sắc thương hiệu Việt.',
+        en: 'Strong upside in premium R&D, joint procurement, and Japan retail cross-listing. Key execution watchpoints include Vietnamese indirect public tender offer rules, local executive retention, and brand heritage stewardship.',
+        zh: '核心协同在于高端研发、联合采购及日本渠道交叉铺货；主要执行风险涉及越南证券法下的间接要约收购合规义务、本土高管留任与品牌文化融合。',
+      },
+      dccTakeaway: {
+        vi: 'Các chủ doanh nghiệp gia đình Việt Nam có thị phần Top 3 trong ngành tiêu dùng – sản xuất đang ở "cửa sổ vàng" để cấu trúc giao dịch chuyển giao thế hệ hoặc bán cổ phần chi phối cho tập đoàn Nhật/Hàn ở mức định giá hấp dẫn. DaiChungCapital chuyên thiết kế cấu trúc HoldCo & lộ trình bảo mật tối ưu thuế cho bên bán.',
+        en: 'Top-3 Vietnamese family-owned consumer manufacturers face a prime window for succession or strategic control exits to Japanese/Korean buyers. DaiChungCapital structures tax-efficient HoldCo exits with strict confidentiality.',
+        zh: '越南消费制造细分领域前三的家族企业正迎来向日韩产业方溢价退出的黄金窗口期。DaiChungCapital专注设计税务优化与高度保密的HoldCo退出架构。',
+      },
+    },
+  },
+  {
+    id: 'vn-12',
+    slug: 'uni-president-dam-phan-thau-tom-jardine-restaurant-group-400-trieu-usd-kfc-pizza-hut-2026',
+    region: 'vietnam',
+    category: 'consumer_industrial',
+    publishedDate: '2026-11-29',
+    readTimeMin: 6,
+    dealValue: '~$400 Million',
+    acquirer: 'Uni-President Enterprises (Taiwan)',
+    target: 'Jardine Restaurant Group (KFC & Pizza Hut Asian/Vietnam Operations)',
+    dealStatus: {
+      vi: 'Đang đàm phán chuyên sâu (Tháng 11/2026)',
+      en: 'In Advanced Talks (Nov 2026)',
+      zh: '深度谈判中（2026年11月）',
+    },
+    officialSource: 'Vietnam Investment Review (VIR) · Bloomberg',
+    title: {
+      vi: 'Uni-President (Đài Loan) đàm phán thâu tóm Jardine Restaurant Group (~400 triệu USD): Tái định hình cuộc đua M&A chuỗi F&B Việt Nam & Châu Á',
+      en: 'Taiwan’s Uni-President in ~$400M Talks for Jardine Restaurant Group (KFC & Pizza Hut Across Vietnam & Asia)',
+      zh: '台湾统一企业拟以约4亿美元收购怡和餐饮集团：重塑越南及亚洲KFC与必胜客连锁并购格局',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu thương vụ Uni-President đàm phán mua lại Jardine Restaurant Group trị giá khoảng 400 triệu USD nắm quyền vận hành KFC và Pizza Hut tại Việt Nam và châu Á.',
+      en: 'Institutional M&A analysis of Uni-President’s ~$400M acquisition talks for Jardine Restaurant Group, operator of KFC and Pizza Hut franchises across Vietnam and Asia.',
+      zh: '深度解析2026年11月台湾统一企业拟以约4亿美元收购怡和餐饮集团（覆盖越南及亚洲KFC/必胜客）的并购估值与特许经营权结构。',
+    },
+    seoKeywords: ['Uni-President 2026', 'Jardine Restaurant Group', 'M&A F&B Việt Nam 2026', 'KFC Pizza Hut', '400 triệu USD'],
+    excerpt: {
+      vi: 'Tập đoàn thực phẩm hàng đầu Đài Loan Uni-President bước vào đàm phán mua lại Jardine Restaurant Group với định giá ước tính 400 triệu USD, mở ra thương vụ M&A F&B đa thị trường lớn nhất châu Á cuối năm 2026.',
+      en: 'Taiwan’s consumer giant Uni-President entered ~$400M acquisition talks for Jardine Restaurant Group—operator of KFC and Pizza Hut outlets across Vietnam and key Asian markets.',
+      zh: '台湾食品零售巨头统一企业就收购怡和餐饮集团展开约4亿美元谈判，标的涵盖越南及亚洲多地KFC与必胜客特许经营门店。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Thương vụ 400 triệu USD và cuộc chuyển giao đế chế QSR tại Đông Nam Á',
+          en: '1. The $400M Multi-Market QSR Franchise Platform Opportunity',
+          zh: '1. 4亿美元跨区域快餐特许经营平台的权属流转',
+        },
+        body: {
+          vi: 'Theo nguồn tin từ Bloomberg và Vietnam Investment Review (VIR) trong tháng 11/2026, Uni-President Enterprises (Đài Loan) đang thương thảo mua lại Jardine Restaurant Group (JRG) từ Tập đoàn Jardine Matheson với quy mô khoảng 400 triệu USD. JRG hiện là một trong những nhà vận hành nhượng quyền lớn nhất khu vực đối với hai thương hiệu KFC và Pizza Hut tại nhiều thị trường trọng điểm châu Á, trong đó có Việt Nam.',
+          en: 'Reported by Bloomberg and VIR in November 2026, Taiwan’s Uni-President Enterprises is in talks to acquire Jardine Restaurant Group (JRG) for roughly $400 million. JRG operates major KFC and Pizza Hut franchise networks across Asia, including a substantial footprint in Vietnam.',
+          zh: '据彭博社与《越南投资评论》(VIR)2026年11月报道，台湾统一企业正洽购怡和集团旗下的怡和餐饮集团（JRG），估值约4亿美元。JRG在越南及亚洲多个核心市场运营着规模庞大的KFC和必胜客连锁网络。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Động lực tích hợp dọc từ sản xuất thực phẩm đến điểm bán trực tiếp',
+          en: '2. Vertical Integration from Food Manufacturing to Direct Consumer Touchpoints',
+          zh: '2. 从食品制造到终端餐饮零售的纵向一体化逻辑',
+        },
+        body: {
+          vi: 'Uni-President vốn đã có hiện diện sâu rộng tại Việt Nam qua mảng sản xuất thực phẩm, đồ uống và thức ăn chăn nuôi, đồng thời vận hành chuỗi bán lẻ 7-Eleven/Starbucks tại Đài Loan. Việc nắm giữ nền tảng QSR quy mô khu vực giúp tập đoàn khép kín chuỗi cung ứng nguyên liệu – chế biến – phân phối và gia tăng biên lợi nhuận gộp.',
+          en: 'Already deeply entrenched in Vietnam’s food and beverage manufacturing sector and experienced in operating 7-Eleven and Starbucks in Taiwan, Uni-President can leverage procurement scale, central kitchens, and logistics to lift store-level EBITDA across JRG’s network.',
+          zh: '统一企业在越南深耕食品饮料制造多年，并在台湾拥有成熟的7-Eleven及星巴克运营经验。纳入JRG区域快餐平台后，可通过中央厨房、原材料集采与物流整合显著抬升单店利润率。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thương vụ phản ánh hai xu hướng lớn cùng lúc: (1) Các tập đoàn đa ngành truyền thống như Jardine Matheson tiếp tục thoái vốn mảng bán lẻ/F&B sử dụng nhiều nhân công để tái phân bổ vốn; (2) Các "đại gia" tiêu dùng Đài Loan – ASEAN tăng tốc gom tài sản tạo dòng tiền mặt tức thì.',
+        en: 'Captures twin regional forces: legacy conglomerates (Jardine Matheson) divesting labor-intensive consumer arms to recycle capital, while Taiwanese/ASEAN consumer leaders scoop up cash-generative multi-market QSR platforms.',
+        zh: '精准折射两大区域趋势：传统综合财团（怡和）加速剥离劳动密集型消费资产以回笼资本，而台资与东盟消费巨头则积极吸纳现金流充沛的跨区域快餐平台。',
+      },
+      valuationAndStructure: {
+        vi: 'Mức định giá ~400 triệu USD cho một nền tảng QSR đa thị trường thường được neo theo bội số 8x–10x EV/EBITDA điều chỉnh sau chi phí nhượng quyền (royalty fee). Điều khoản tiên quyết (Condition Precedent) bắt buộc trong hợp đồng SPA là sự chấp thuận bằng văn bản của chủ thương hiệu gốc (Yum! Brands) đối với điều khoản thay đổi quyền kiểm soát (Change of Control).',
+        en: 'A ~$400M valuation typically implies an 8x–10x post-royalty EV/EBITDA multiple. Mandatory SPA closing conditions hinge on Yum! Brands’ formal Change-of-Control consent and franchise renewal tenure across each jurisdiction.',
+        zh: '约4亿美元估值通常对应扣除特许权使用费后8x–10x EV/EBITDA倍数。SPA交割的核心先决条件（CP）在于获得品牌方百胜（Yum! Brands）针对控制权变更（Change of Control）的正式书面同意及各市场特许经营续约期限确认。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro chính nằm ở cạnh tranh khốc liệt từ các chuỗi đồ ăn nhanh nội địa/Hàn Quốc tại Việt Nam, chi phí mặt bằng thương mại tăng và áp lực chuyển đổi số đơn hàng giao tận nơi (delivery margin compression).',
+        en: 'Primary risks center on intensifying local and Korean QSR competition in Vietnam, prime retail rent inflation, and third-party delivery aggregator commission drag on store margins.',
+        zh: '主要风险包括越南本土及韩式快餐品牌的激烈竞争、核心商圈租金上涨，以及外卖平台抽佣对门店净利率的持续挤压。',
+      },
+      dccTakeaway: {
+        vi: 'Đối với các chuỗi F&B và bán lẻ tại Việt Nam muốn gọi vốn hoặc bán chiến lược quy mô 15–100 triệu USD, yếu tố quyết định định giá năm 2026–2027 là "Unit Economics sạch" (EBITDA từng cửa hàng, thời gian hoàn vốn mở mới dưới 18 tháng) và hợp đồng thuê mặt bằng/nhượng quyền chuẩn hóa.',
+        en: 'For Vietnamese F&B chains targeting $15M–$100M exits, 2026–2027 buyers price strictly on verified store-level unit economics (<18-month payback) and clean, transferable lease/franchise agreements.',
+        zh: '对于寻求1500万–1亿美元战略退出的越南餐饮连锁，2026–2027年买方的核心定价标尺是经审计的单店盈利模型（回收期低于18个月）及规范可转移的租约与特许权合同。',
+      },
+    },
+  },
+  {
+    id: 'vn-13',
+    slug: 'asahi-mutual-life-hoan-tat-thau-tom-100-mvi-life-viet-nam-2026',
+    region: 'vietnam',
+    category: 'banking_finance',
+    publishedDate: '2026-11-28',
+    readTimeMin: 6,
+    dealValue: '100% Equity Buyout',
+    acquirer: 'Asahi Mutual Life Insurance (Japan)',
+    target: 'MVI Life Co., Ltd. (Vietnam)',
+    dealStatus: {
+      vi: 'Đã hoàn tất giao dịch (Cuối tháng 10/2026)',
+      en: 'Completed (Late Oct 2026)',
+      zh: '已完成交割（2026年10月底）',
+    },
+    officialSource: 'Vietnam Investment Review (VIR) · DealStreetAsia',
+    title: {
+      vi: 'Asahi Mutual Life (Nhật Bản) hoàn tất thâu tóm 100% MVI Life Việt Nam: Làn sóng định chế Nhật gom tài sản bảo hiểm – tài chính 2026',
+      en: 'Japan’s Asahi Mutual Life Completes 100% Acquisition of MVI Life Vietnam: Institutional Insurance M&A Playbook',
+      zh: '日本朝日生命完成100%收购越南MVI Life：2026年日资机构抄底越南寿险牌照的战略布局',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu thương vụ Asahi Mutual Life Insurance (Nhật Bản) hoàn tất mua lại 100% MVI Life Việt Nam cuối tháng 10/2026 và xu hướng M&A bảo hiểm nhân thọ.',
+      en: 'Institutional M&A analysis of Asahi Mutual Life’s completed 100% acquisition of Vietnam’s MVI Life in late October 2026 and cross-border insurance valuation trends.',
+      zh: '深度解析日本朝日生命保险于2026年10月底完成全资收购越南MVI Life的牌照价值、估值逻辑与监管审批要点。',
+    },
+    seoKeywords: ['Asahi Life MVI Life 2026', 'M&A bảo hiểm Việt Nam 2026', 'tài chính ngân hàng M&A', 'vốn Nhật Bản bảo hiểm', 'M&A Việt Nam'],
+    excerpt: {
+      vi: 'Cuối tháng 10/2026, tập đoàn bảo hiểm nhân thọ lâu đời Nhật Bản Asahi Mutual Life chính thức hoàn tất mua lại 100% MVI Life Việt Nam, khẳng định sức hút dài hạn của thị trường tài chính – bảo hiểm Việt Nam.',
+      en: 'In late October 2026, Japan’s Asahi Mutual Life finalized its 100% acquisition of MVI Life Co., Ltd., converting the Vietnamese life insurer into a wholly owned subsidiary.',
+      zh: '2026年10月底，日本老牌寿险机构朝日生命正式完成对越南MVI Life的100%股权收购，将其纳为全资子公司，彰显对越南长期保障市场的坚定信心。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Cột mốc hoàn tất thương vụ 100% vốn ngoại ngành bảo hiểm nhân thọ năm 2026',
+          en: '1. Landmark 100% Foreign Life-Insurance Buyout Completed in Q4 2026',
+          zh: '1. 2026年第四季度落地的100%外资寿险全资并购里程碑',
+        },
+        body: {
+          vi: 'Theo Vietnam Investment Review (VIR), Asahi Mutual Life Insurance Company (Nhật Bản) đã chính thức hoàn tất thương vụ mua lại toàn bộ vốn điều lệ tại Công ty TNHH Bảo hiểm Nhân thọ MVI (MVI Life), đưa doanh nghiệp này trở thành công ty con sở hữu 100% của tập đoàn Nhật Bản. Thương vụ diễn ra song hành với các hoạt động tài trợ vốn định chế quy mô lớn khác tại Việt Nam như gói đề xuất tín dụng tới 300 triệu USD của IFC cho VIB.',
+          en: 'According to VIR, Japan’s Asahi Mutual Life completed its acquisition of MVI Life Co., Ltd. at the end of October 2026, turning it into a wholly owned subsidiary. The closing accompanies broader institutional capital commitments to Vietnam’s financial sector, including IFC’s proposed $300M financing package for VIB.',
+          zh: '据《越南投资评论》(VIR)报道，日本朝日生命保险已于2026年10月底完成对越南MVI Life的全部股权收购。该交易与国际金融公司（IFC）拟向VIB银行提供最高3亿美元融资等事件共同印证了国际机构资本对越南金融体系的持续加码。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Chiến lược "mua giấy phép & hạ tầng sẵn có" đón chu kỳ phục hồi bảo hiểm',
+          en: '2. Brownfield License Entry Ahead of Vietnam’s Insurance Recovery Cycle',
+          zh: '2. 借道“存量牌照收购”布局越南寿险行业复苏周期',
+        },
+        body: {
+          vi: 'Sau giai đoạn siết chặt chuẩn mực tư vấn và minh bạch hóa kênh bancassurance theo Luật Kinh doanh Bảo hiểm mới, mặt bằng định giá các công ty bảo hiểm quy mô vừa tại Việt Nam trở nên hợp lý hơn nhiều so với giai đoạn 2019–2022. Đối với các định chế bảo hiểm Nhật Bản đang đối mặt già hóa dân số và lãi suất nội địa thấp, tỷ lệ thâm nhập bảo hiểm còn thấp tại Việt Nam là dư địa tăng trưởng cấu trúc trong 20 năm tới.',
+          en: 'Following regulatory tightening under Vietnam’s revised Insurance Business Law and bancassurance reforms, mid-sized life insurer valuations have reset attractively relative to 2019–2022 peaks. For Japanese insurers facing domestic demographic headwinds, Vietnam’s low insurance penetration offers a multi-decade structural growth runway.',
+          zh: '在新《保险经营法》强化银保合规整顿后，越南中型寿险公司估值较2019–2022年高点显著回归理性。面对日本本土老龄化瓶颈，越南极低的寿险渗透率为日资险企提供了长达20年的结构性增长空间。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thương vụ thể hiện tư duy "đi ngược chu kỳ" (counter-cyclical investing) đặc trưng của dòng vốn định chế Nhật Bản: mua đứt 100% khi thị trường vừa đi qua đáy niềm tin để nắm trọn quyền tái thiết sản phẩm, công nghệ và kênh phân phối đại lý chuẩn mực.',
+        en: 'Classic counter-cyclical Japanese institutional deployment: acquiring 100% ownership near a sentiment trough to rebuild agency governance, actuarial discipline, and digital distribution from a clean slate.',
+        zh: '典型的日资机构逆周期布局逻辑：在行业信任低谷期全资接手，从而掌握100%主导权以重塑产品精算纪律、合规代理体系与数字化分销。',
+      },
+      valuationAndStructure: {
+        vi: 'Trong M&A bảo hiểm nhân thọ năm 2026, định giá tập trung vào Giá trị nội tại (Embedded Value – EV) và Giá trị kinh doanh mới (VNB) thay vì chỉ nhìn tổng doanh thu phí. Việc sở hữu 100% giúp Asahi Life toàn quyền bơm vốn bổ sung (capital injection) đáp ứng chuẩn biên khả năng thanh toán theo rủi ro (RBC) sắp áp dụng.',
+        en: '2026 life-insurance M&A anchors strictly on Embedded Value (EV) and Value of New Business (VNB) rather than headline premium growth. Full ownership gives Asahi Life unencumbered flexibility to inject solvency capital ahead of Risk-Based Capital (RBC) implementation.',
+        zh: '2026年寿险并购估值严格锚定内含价值（EV）与新业务价值（VNB），而非单纯保费规模。全资控股让朝日生命可灵活注资以应对即将落地的风险导向偿付能力（RBC）监管标准。',
+      },
+      synergyAndRisks: {
+        vi: 'Thách thức cốt lõi sau M&A là xây dựng lại tỷ lệ duy trì hợp đồng năm thứ 2 (persistency rate), kiểm soát chi phí khai thác mới và cạnh tranh nhân sự quản lý đại lý chất lượng cao tại TP.HCM và Hà Nội.',
+        en: 'Key post-merger execution hurdles include lifting Year-2 policy persistency rates, disciplining acquisition costs, and competing for top agency leaders in Ho Chi Minh City and Hanoi.',
+        zh: '并购后的核心执行难点在于提升保单次年继续率（Persistency Rate）、严控获客费用率，并在胡志明市与河内争夺优质代理人管理团队。',
+      },
+      dccTakeaway: {
+        vi: 'Dòng vốn định chế Nhật Bản và Hàn Quốc vẫn đang tích cực săn tìm các định chế tài chính, công ty tài chính tiêu dùng, bảo hiểm phi nhân thọ và fintech có giấy phép sạch tại Việt Nam. DaiChungCapital hỗ trợ trọn gói quy trình thẩm định pháp lý chuyên ngành (Bộ Tài chính / NHNN) và kết nối trực tiếp cấp Ban điều hành tại Tokyo – Seoul.',
+        en: 'Japanese and Korean financial groups remain active buyers for licensed Vietnamese insurers, consumer-finance firms, and fintechs. DaiChungCapital guides regulatory approvals (MoF/SBV) and direct Tokyo–Seoul C-suite outreach.',
+        zh: '日韩金融机构仍在积极搜寻越南持牌保险、消金及金融科技标的。DaiChungCapital提供越南财政部/央行审批辅导及直通东京、首尔总部高管的跨境撮合服务。',
+      },
+    },
+  },
 ];

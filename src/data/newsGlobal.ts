@@ -812,4 +812,167 @@ export const GLOBAL_NEWS_2026: NewsArticle[] = [
       },
     },
   },
+  {
+    id: 'gl-11',
+    slug: 'schneider-electric-thau-tom-ptc-23-7-ty-usd-toan-tien-mat-industrial-ai-2026',
+    region: 'international',
+    category: 'tech_ai',
+    publishedDate: '2026-11-30',
+    readTimeMin: 6,
+    dealValue: '$23.7 Billion (€21.1B)',
+    acquirer: 'Schneider Electric (France)',
+    target: 'PTC Inc. (United States)',
+    dealStatus: {
+      vi: 'Đã ký thỏa thuận chính thức (Tháng 10/2026)',
+      en: 'Definitive Agreement Signed (Oct 2026)',
+      zh: '已签署最终协议（2026年10月）',
+    },
+    officialSource: 'Reuters · PTC Official Release · DealRoom',
+    featured: true,
+    title: {
+      vi: 'Schneider Electric chi 23,7 tỷ USD toàn tiền mặt thâu tóm PTC: Siêu thương vụ kết hợp phần cứng điện năng & Industrial AI lớn nhất lịch sử',
+      en: 'Schneider Electric’s $23.7B All-Cash Acquisition of PTC: Bridging Energy Hardware and Industrial AI Software',
+      zh: '施耐德电气以237亿美元全现金收购PTC：史上最大能源硬件与工业AI软件融合并购',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu thương vụ Schneider Electric mua lại hãng phần mềm công nghiệp PTC (Mỹ) trị giá 23,7 tỷ USD (21,1 tỷ EUR) toàn tiền mặt và chiến lược Industrial AI 2026.',
+      en: 'Institutional M&A analysis of Schneider Electric’s $23.7B (€21.1B) all-cash acquisition of Boston-based industrial software leader PTC and its AI data-center & smart-factory thesis.',
+      zh: '深度解析施耐德电气以237亿美元（211亿欧元）全现金收购美国工业软件巨头PTC的交易结构、协同逻辑与财务杠杆分析。',
+    },
+    seoKeywords: ['Schneider Electric PTC 2026', 'M&A quốc tế 2026', '23,7 tỷ USD', 'Industrial AI', 'phần mềm công nghiệp'],
+    excerpt: {
+      vi: 'Thương vụ lớn nhất lịch sử Schneider Electric trị giá 23,7 tỷ USD toàn tiền mặt nhằm thâu tóm PTC (Mỹ) tạo nên gã khổng lồ tích hợp phần cứng quản trị năng lượng, phần mềm CAD/PLM và Industrial AI toàn cầu.',
+      en: 'In the largest acquisition in its history, France’s Schneider Electric agreed to acquire U.S. industrial software powerhouse PTC for $23.7B (€21.1B) in all cash, fusing energy hardware with CAD/PLM and industrial AI.',
+      zh: '施耐德电气发起公司史上最大并购，以237亿美元全现金收购美国工业软件巨头PTC，全面打通能源硬件、CAD/PLM软件与工业人工智能生态。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Cú đặt cược 23,7 tỷ USD vào hạ tầng nhà máy số và trung tâm dữ liệu AI',
+          en: '1. A $23.7B Bet on Digital Factories and AI Data-Center Lifecycle Software',
+          zh: '1. 237亿美元重注数字化工厂与AI数据中心全生命周期软件',
+        },
+        body: {
+          vi: 'Theo Reuters và thông cáo chính thức từ PTC trong quý IV/2026, tập đoàn công nghệ năng lượng và tự động hóa Pháp Schneider Electric đã đạt thỏa thuận chính thức mua lại PTC (trụ sở tại Boston, Mỹ) với giá trị doanh nghiệp (Enterprise Value) ước tính 23,7 tỷ USD (21,1 tỷ EUR) bằng 100% tiền mặt. Kết hợp cùng hệ sinh thái AVEVA mà Schneider đã nắm giữ, PTC mang lại bộ phần mềm thiết kế CAD, quản lý vòng đời sản phẩm (PLM) và IoT công nghiệp hàng đầu thế giới.',
+          en: 'According to Reuters and PTC’s official announcement in Q4 2026, French energy-tech leader Schneider Electric signed a definitive all-cash agreement to acquire Boston-based PTC at an implied enterprise value of $23.7 billion (€21.1B). Paired with Schneider’s AVEVA unit, PTC adds flagship CAD, PLM, and industrial IoT software to capture surging enterprise industrial-AI demand.',
+          zh: '据路透社与PTC官方公告，法国能源技术巨头施耐德电气签署最终协议，以约237亿美元（211亿欧元）隐含企业价值全现金收购总部位于波士顿的PTC。叠加施耐德既有的AVEVA平台，PTC的旗舰CAD、PLM及工业物联网软件将全面赋能工业AI与智能工厂需求。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Làn sóng "Software-Defined Hardware" định giá lại toàn ngành công nghiệp',
+          en: '2. Software-Defined Hardware: Re-Rating Legacy Industrial Multiples',
+          zh: '2. “软件定义硬件”浪潮重塑传统工业巨头估值体系',
+        },
+        body: {
+          vi: 'Bằng việc nâng tỷ trọng doanh thu phần mềm đăng ký định kỳ (ARR/SaaS) có biên lợi nhuận gộp trên 75%, Schneider Electric đang từng bước chuyển đổi định vị từ nhà sản xuất thiết bị điện sang tập đoàn nền tảng công nghiệp số (Industrial Tech Platform), qua đó kỳ vọng mở rộng bội số định giá cổ phiếu (multiple re-rating) trên sàn chứng khoán châu Âu.',
+          en: 'By substantially lifting high-margin recurring SaaS/ARR software revenue, Schneider Electric accelerates its strategic transition from electrical hardware manufacturer to an end-to-end industrial tech platform—targeting structural equity multiple expansion.',
+          zh: '通过大幅提升高毛利经常性软件订阅收入（ARR）占比，施耐德电气正从传统电气设备制造商加速跃升为端到端工业科技平台，剑指资本市场估值中枢的结构性上移。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Đây là hình mẫu tiêu biểu của M&A chuyển đổi mô hình kinh doanh (Transformative M&A) năm 2026: các tập đoàn phần cứng châu Âu dùng bảng cân đối mạnh để mua đứt phần mềm lõi của Mỹ nhằm khóa chặt khách hàng doanh nghiệp xuyên suốt từ khâu thiết kế đến vận hành năng lượng.',
+        en: 'A textbook 2026 transformative M&A move: European industrial leaders deploying strong balance sheets to acquire U.S. mission-critical software, locking in enterprise clients from product design through live energy operations.',
+        zh: '2026年转型升级型并购的典范：欧洲工业巨头依托稳健资产负债表全现金收购美国核心工业软件，打通从产品设计到能源运维的客户全周期闭环。',
+      },
+      valuationAndStructure: {
+        vi: 'Cấu trúc thanh toán 100% tiền mặt (All-Cash) tạo sức thuyết phục tuyệt đối với cổ đông PTC và tránh pha loãng cổ phiếu Schneider, song sẽ đẩy tỷ lệ nợ ròng/EBITDA tăng đáng kể trong 24 tháng đầu sau closing, đòi hỏi kỷ luật dòng tiền tự do (FCF) cực cao để giảm đòn bẩy (de-leveraging).',
+        en: 'An all-cash structure maximizes deal certainty for PTC shareholders and avoids Schneider equity dilution, but temporarily lifts Net Debt/EBITDA—making disciplined post-close free-cash-flow generation critical for rapid deleveraging.',
+        zh: '全现金支付为PTC股东提供了极高的交易确定性并避免施耐德股权稀释，但短期内会推高净债务/EBITDA比率，考验并购后24个月内强劲自由现金流去杠杆能力。',
+      },
+      synergyAndRisks: {
+        vi: 'Cộng hưởng bán chéo rất lớn giữa tệp khách hàng nhà máy – trung tâm dữ liệu toàn cầu của Schneider và phần mềm PTC/AVEVA. Rủi ro lớn nhất là xung đột văn hóa giữa tập đoàn công nghiệp châu Âu và đội ngũ kỹ sư phần mềm Mỹ, cũng như quy trình phê duyệt chống độc quyền xuyên Đại Tây Dương (EU/US).',
+        en: 'Substantial cross-selling upside across Schneider’s global factory and data-center client base alongside AVEVA. Principal risks include European industrial vs. U.S. SaaS cultural integration and transatlantic antitrust clearance.',
+        zh: '施耐德全球工业与数据中心客群与PTC/AVEVA软件的交叉销售空间巨大；核心风险在于欧洲工业集团与美国SaaS工程师团队的文化整合及美欧跨大西洋反垄断审查。',
+      },
+      dccTakeaway: {
+        vi: 'Bài học chiến lược cho doanh nghiệp sản xuất – KCN – hạ tầng Việt Nam: tài sản có tích hợp dữ liệu, tự động hóa và quản trị năng lượng xanh (ESG/Digital Twin) luôn đạt hệ số định giá M&A cao hơn 30–50% so với tài sản phần cứng thuần túy.',
+        en: 'Key takeaway for Vietnamese industrial and infrastructure owners: assets integrated with automation, digital-twin software, and ESG energy management command a 30–50% M&A valuation premium over pure hardware peers.',
+        zh: '对越南制造与工业地产企业的重要启示：融合自动化、数字孪生软件与ESG能源管理能力的资产，在M&A中往往可获得较纯硬件同行高出30%–50%的估值溢价。',
+      },
+    },
+  },
+  {
+    id: 'gl-12',
+    slug: 'shield-ai-thau-tom-echodyne-5-3-ty-usd-conocophillips-ban-mang-na-uy-3-9-ty-usd-2026',
+    region: 'international',
+    category: 'energy_infra',
+    publishedDate: '2026-11-29',
+    readTimeMin: 6,
+    dealValue: '$9.2 Billion Combined ($5.3B + $3.9B)',
+    acquirer: 'Shield AI (US) · Vår Energi (Norway)',
+    target: 'Echodyne ($5.3B) · ConocoPhillips Norway Assets ($3.9B)',
+    dealStatus: {
+      vi: 'Đã công bố thỏa thuận (Tháng 11/2026)',
+      en: 'Agreements Announced (Nov 2026)',
+      zh: '已宣布交易协议（2026年11月）',
+    },
+    officialSource: 'Intellizence · Jefferies · Bloomberg',
+    title: {
+      vi: 'Shield AI mua Echodyne (5,3 tỷ USD) & ConocoPhillips bán mảng dầu khí Na Uy cho Vår Energi (3,9 tỷ USD): Hai thái cực M&A toàn cầu tháng 11/2026',
+      en: 'Shield AI–Echodyne ($5.3B) & ConocoPhillips–Vår Energi ($3.9B): Divergent Capital Allocation in Late-2026 Global M&A',
+      zh: 'Shield AI以53亿美元收购Echodyne与康菲石油39亿美元出售挪威业务：2026年底全球并购的双轨分化',
+    },
+    seoDescription: {
+      vi: 'Phân tích hai thương vụ M&A quốc tế nổi bật tháng 11/2026: Shield AI thâu tóm Echodyne (5,3 tỷ USD) trong mảng Defense-Tech AI và ConocoPhillips thoái mảng Na Uy cho Vår Energi (3,9 tỷ USD).',
+      en: 'Institutional M&A analysis of November 2026’s contrasting $9.2B deal wave: Shield AI’s $5.3B defense-AI buyout of Echodyne and ConocoPhillips’ $3.9B Norway divestment to Vår Energi.',
+      zh: '深度解析2026年11月两宗代表性国际并购：国防AI独角兽Shield AI以53亿美元收购雷达厂商Echodyne，以及康菲石油39亿美元向Vår Energi剥离挪威油气资产。',
+    },
+    seoKeywords: ['Shield AI Echodyne 2026', 'ConocoPhillips Var Energi 2026', 'M&A quốc tế tháng 11 2026', 'Defense Tech M&A', 'năng lượng châu Âu'],
+    excerpt: {
+      vi: 'Hai thương vụ tổng quy mô 9,2 tỷ USD trong tháng 11/2026 khắc họa rõ nét bức tranh tái phân bổ vốn toàn cầu: bùng nổ mua lại công nghệ AI tự hành – quốc phòng song hành cùng làn sóng thoái vốn chọn lọc tài sản năng lượng truyền thống.',
+      en: 'Two headline November 2026 deals totaling $9.2B spotlight global capital’s dual playbook: aggressive scaling in autonomous defense-AI alongside disciplined energy portfolio high-grading.',
+      zh: '2026年11月总计92亿美元的两宗焦点交易勾勒出全球资本的双轨策略：一边激进并购自主国防AI技术，另一边严守纪律剥离非核心传统油气资产。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Defense-Tech AI bứt phá: Shield AI chi 5,3 tỷ USD thâu tóm công nghệ radar Echodyne',
+          en: '1. Defense-Tech AI Scaling: Shield AI’s $5.3B Acquisition of Echodyne',
+          zh: '1. 国防AI加速整合：Shield AI斥资53亿美元收购雷达技术商Echodyne',
+        },
+        body: {
+          vi: 'Theo dữ liệu thị trường M&A tháng 11/2026 từ Intellizence, kỳ lân công nghệ quốc phòng tự hành Mỹ Shield AI đã đạt thỏa thuận thâu tóm Echodyne – công ty tiên phong về công nghệ radar siêu vật liệu (metamaterials radar) – với giá trị khoảng 5,3 tỷ USD. Thương vụ giúp Shield AI tích hợp sâu năng lực cảm biến tầm xa vào nền tảng phi công AI tự hành, đáp ứng nhu cầu hiện đại hóa hệ thống không người lái toàn cầu.',
+          en: 'Tracked by Intellizence in November 2026, U.S. autonomous defense-tech leader Shield AI agreed to acquire metamaterials radar innovator Echodyne for ~$5.3 billion. Integrating Echodyne’s compact precision radar directly strengthens Shield AI’s autonomous flight and defense-system stack.',
+          zh: '据Intellizence 2026年11月并购数据，美国自主国防AI领军企业Shield AI达成协议，以约53亿美元收购超材料雷达创新企业Echodyne，将其高精度紧凑型雷达深度整合至自主飞行与无人系统平台。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Kỷ luật vốn ngành năng lượng: ConocoPhillips thoái mảng Na Uy cho Vår Energi (3,9 tỷ USD)',
+          en: '2. Energy Capital Discipline: ConocoPhillips Divests Norway Operations to Vår Energi ($3.9B)',
+          zh: '2. 能源资本纪律：康菲石油39亿美元向Vår Energi出售挪威业务',
+        },
+        body: {
+          vi: 'Ở chiều ngược lại của dòng vốn, tập đoàn dầu khí Mỹ ConocoPhillips đồng ý chuyển nhượng mảng khai thác dầu khí tại Na Uy cho nhà vận hành bản địa Vår Energi với giá trị 3,9 tỷ USD. Giao dịch phản ánh chiến lược tập trung vốn vào các mỏ có chi phí hòa vốn thấp nhất tại Bắc Mỹ của các "đại gia" năng lượng Mỹ, đồng thời trao cơ hội mở rộng quy mô tức thì cho các nhà vô địch khu vực tại Biển Bắc.',
+          en: 'In parallel, U.S. energy major ConocoPhillips agreed to divest its Norway oil-and-gas operations to regional operator Vår Energi for $3.9 billion—underscoring U.S. majors’ capital discipline while allowing North Sea specialists to capture operational scale.',
+          zh: '与此同时，美国能源巨头康菲石油同意以39亿美元将挪威油气业务出售给区域运营商Vår Energi。这体现了美国巨头聚焦低成本核心区块的资本纪律，也为北海本土龙头提供了立竿见影的规模扩张机遇。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Cả hai thương vụ cho thấy quy luật sắc bén của M&A cuối năm 2026: "chuyên môn hóa sâu" (pure-play specialization) luôn thắng thế trước mô hình dàn trải. Bên bán sẵn sàng cắt bỏ tài sản tốt nhưng không còn nằm trong trọng tâm chiến lược để tối ưu ROIC.',
+        en: 'Both deals reinforce late-2026 M&A’s core axiom: pure-play specialization outperforms conglomerates. Sellers willingly divest solid non-core assets to sharpen ROIC and fund higher-return priorities.',
+        zh: '两宗交易共同印证2026年底全球并购的核心铁律：深度专业化胜过多元化摊大饼，卖方果断剥离非核心优质资产以优化投入资本回报率（ROIC）。',
+      },
+      valuationAndStructure: {
+        vi: 'Trong khi tài sản Deep-Tech / Defense AI được định giá theo bội số doanh thu tương lai và hợp đồng chính phủ dài hạn (backlog multiples), tài sản dầu khí thượng nguồn như thương vụ Vår Energi được định giá cực kỳ kỷ luật theo dòng tiền chiết khấu (NAV/DCF) ở kịch bản giá dầu thận trọng và nghĩa vụ tháo dỡ mỏ (decommissioning liabilities).',
+        en: 'Whereas Defense-AI commands forward-backlog and IP scarcity multiples, upstream energy divestments like ConocoPhillips–Vår Energi price strictly on conservative-strip DCF/NAV models adjusted for North Sea tax regimes and decommissioning liabilities.',
+        zh: '国防AI标的享受订单积压与技术稀缺性高倍数估值，而上游油气剥离案则严格基于保守油价曲线的DCF/NAV模型，并精确扣减北海税制及油田弃置成本。',
+      },
+      synergyAndRisks: {
+        vi: 'Thương vụ Shield AI – Echodyne đối mặt thẩm định nghiêm ngặt về chuỗi cung ứng quốc phòng và tích hợp phần cứng – phần mềm; còn Vår Energi hưởng lợi ngay từ cộng hưởng hạ tầng khai thác sẵn có tại thềm lục địa Na Uy nhưng chịu rủi ro biến động giá năng lượng toàn cầu.',
+        en: 'Shield AI–Echodyne requires seamless hardware-software integration under defense procurement scrutiny; Vår Energi unlocks immediate North Sea infrastructure synergies while managing commodity-price and fiscal-policy exposure.',
+        zh: 'Shield AI与Echodyne需在国防采购审查下攻克软硬件融合难题；Vår Energi虽能即刻兑现挪威大陆架基础设施协同，但仍需对冲国际油价与能源税收波动风险。',
+      },
+      dccTakeaway: {
+        vi: 'Tại Việt Nam, chiến lược "Carve-out & Portfolio High-Grading" (tách bán mảng ngoài cốt lõi cho nhà vận hành chuyên biệt) là cơ hội cực lớn cho các tập đoàn đa ngành giải phóng hàng trăm triệu USD tiền mặt ngay trong năm 2027. DaiChungCapital đồng hành cấu trúc tách mảng (carve-out) sạch pháp lý và chào bán bảo mật tới đúng bên mua chiến lược.',
+        en: 'In Vietnam, strategic carve-outs and portfolio high-grading offer domestic conglomerates a clean path to unlock hundreds of millions in liquidity heading into 2027. DaiChungCapital structures clean legal carve-outs and targeted strategic sale processes.',
+        zh: '在越南市场，“非核心业务分拆出售（Carve-out）”正成为本土综合集团在2027年前释放数亿美元流动性的绝佳路径。DaiChungCapital专业辅导法务剥离与精准战略买方竞价。',
+      },
+    },
+  },
 ];
