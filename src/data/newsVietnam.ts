@@ -2,6 +2,252 @@ import { NewsArticle } from '../types/ma';
 
 export const VIETNAM_NEWS_2026: NewsArticle[] = [
   {
+    id: 'vn-14',
+    slug: 'phat-dat-chi-295-trieu-usd-mua-35-phan-tram-lotte-properties-hcmc-thu-thiem-2026',
+    region: 'vietnam',
+    category: 'real_estate',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '~$295 Million',
+    acquirer: 'Phat Dat Real Estate Development Corp (PDR)',
+    target: 'Lotte Properties HCMC (35% Stake — Thu Thiem)',
+    dealStatus: {
+      vi: 'Công bố thương vụ (Q4/2026)',
+      en: 'Transaction Disclosed (Q4 2026)',
+      zh: '交易披露（2026年第四季度）',
+    },
+    officialSource: 'KPMG Vietnam · CafeF · Tin Nhanh Chung Khoan',
+    featured: true,
+    title: {
+      vi: 'Phát Đạt (PDR) chi gần 295 triệu USD mua 35% cổ phần Lotte Properties HCMC tại Thủ Thiêm: Cú hích M&A BĐS nội địa cuối 2026',
+      en: 'Phat Dat (PDR) Acquires 35% Stake in Lotte Properties HCMC (~$295M): Landmark Late-2026 Domestic Real Estate M&A',
+      zh: '发达地产（PDR）斥资近2.95亿美元收购守添Lotte Properties HCMC 35%股权：2026年末越南本土房地产并购标杆',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu thương vụ Phát Đạt (PDR) mua 35% cổ phần dự án Lotte Properties HCMC tại Thủ Thiêm trị giá ~295 triệu USD cuối năm 2026 và xu hướng dòng vốn nội.',
+      en: 'Institutional M&A commentary on Phat Dat’s ~$295M acquisition of a 35% stake in Lotte Properties HCMC in Thu Thiem and domestic capital dominance in late-2026 Vietnam M&A.',
+      zh: '深度解析2026年末发达地产约2.95亿美元入股守添Lotte Properties HCMC 35%股权的交易逻辑与越南本土资本趋势。',
+    },
+    seoKeywords: ['M&A Việt Nam 2026', 'Phát Đạt PDR', 'Lotte Properties HCMC', 'M&A bất động sản Thủ Thiêm', 'dòng vốn nội'],
+    excerpt: {
+      vi: 'Thương vụ trị giá gần 295 triệu USD cho 35% cổ phần tại siêu dự án lõi trung tâm Thủ Thiêm củng cố vị thế áp đảo gần 95% của dòng vốn nội địa trong mảng M&A bất động sản Việt Nam cuối 2026.',
+      en: 'The ~$295 million acquisition of a 35% stake in the prime Thu Thiem mixed-use landmark reinforces domestic buyers’ ~95% share of Vietnam’s late-2026 real estate M&A volume.',
+      zh: '近2.95亿美元入股守添核心综合体项目35%股权，进一步巩固了本土买方在2026年末越南房地产并购额中近95%的主导占比。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Bối cảnh thương vụ: Quy mô bình quân giao dịch M&A Việt Nam tăng vọt 79%',
+          en: '1. Deal Context: Average Vietnam M&A Ticket Size Surges 79% to $63.5M',
+          zh: '1. 交易背景：越南单笔并购平均规模飙升79%至6350万美元',
+        },
+        body: {
+          vi: 'Theo các báo cáo cập nhật từ KPMG, JLL và Avison Young tại Diễn đàn M&A Việt Nam cuối năm 2026, thị trường không còn chạy theo số lượng mà tập trung mạnh vào các tài sản lõi có pháp lý và vị trí độc tôn. Quy mô bình quân mỗi thương vụ tăng vọt gần 79% lên 63,5 triệu USD. Nổi bật trong nhóm giao dịch lớn nhất là thương vụ Phát Đạt (PDR) chi gần 295 triệu USD để sở hữu 35% cổ phần tại dự án trọng điểm Lotte Properties HCMC thuộc khu đô thị mới Thủ Thiêm.',
+          en: 'According to late-2026 market reports from KPMG, JLL, and Avison Young at the Vietnam M&A Forum, dealmaking has pivoted sharply toward high-conviction, core-location assets, pushing average deal size up nearly 79% to $63.5 million. Standing out among the year’s headline transactions is Phat Dat’s ~$295 million investment for a 35% stake in Lotte Properties HCMC in Thu Thiem.',
+          zh: '据毕马威、仲量联行与高力国际在2026年末越南并购论坛发布的最新数据，市场重心已全面转向核心区位优质资产，单笔平均交易额跃升近79%至6350万美元。其中，发达地产以约2.95亿美元收购守添Lotte Properties HCMC 35%股权成为年度焦点交易。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Vai trò dẫn dắt của dòng vốn nội tại phân khúc đất vàng trung tâm',
+          en: '2. Domestic Capital Takes Command of Prime Urban Core Assets',
+          zh: '2. 本土资本全面主导核心城区稀缺资产',
+        },
+        body: {
+          vi: 'Điểm chuyển biến đáng chú ý nhất năm 2026 là dòng vốn nội địa chiếm trên 50% tổng giá trị M&A toàn thị trường và gần 95% giá trị M&A ngành bất động sản. Các tập đoàn Việt Nam am hiểu sâu sắc thủ tục pháp lý địa phương, bảng giá đất mới và khả năng huy động vốn đa kênh đang trở thành đối tác chiến lược không thể thiếu của các nhà đầu tư Hàn Quốc và Singapore tại TP.HCM.',
+          en: 'A defining trend of 2026 is domestic capital accounting for over 50% of total Vietnam M&A value and nearly 95% of real estate M&A. Local developers with deep regulatory mastery, updated land-pricing visibility, and agile capital access have become indispensable co-investment partners for Korean and Singaporean conglomerates in Ho Chi Minh City.',
+          zh: '2026年最显著的趋势是本土资本占全市场并购总额50%以上，并在房地产并购中占比近95%。熟悉本地审批流程、新地价体系与多元融资渠道的越南头部房企，正成为韩资与新加坡资本在胡志明市不可或缺的战略伙伴。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Liên doanh chiến lược tỷ lệ 35% giúp bên mua nội địa tiếp cận quỹ đất lõi Thủ Thiêm có tính khan hiếm tuyệt đối mà không phải tự gánh toàn bộ rủi ro phát triển hạ tầng ban đầu.',
+        en: 'A 35% strategic joint-venture stake gives the domestic buyer exposure to irreplaceable Thu Thiem prime land while sharing development execution with an international sponsor.',
+        zh: '35%战略持股既让本土买方锁定守添不可复制的核心土地价值，又与国际开发商共担大型综合体开发周期风险。',
+      },
+      valuationAndStructure: {
+        vi: 'Mức định giá hàm ý ~840 triệu USD cho toàn bộ vốn chủ sở hữu dự án phản ánh kỳ vọng tăng trưởng mạnh của trung tâm tài chính quốc tế Thủ Thiêm giai đoạn 2026–2030.',
+        en: 'The implied ~$840 million full-equity valuation reflects strong long-term repricing expectations for the Thu Thiem International Financial Center corridor through 2030.',
+        zh: '隐含约8.4亿美元的项目整体股权估值，充分反映了市场对2026–2030年守添国际金融中心板块价值重估的长期预期。',
+      },
+      synergyAndRisks: {
+        vi: 'Cộng hưởng lớn nằm ở năng lực triển khai pháp lý, bán hàng nội địa kết hợp tiêu chuẩn vận hành thương mại quốc tế; rủi ro chính xoay quanh tiến độ hoàn thiện nghĩa vụ tài chính đất đai và chi phí vốn trung hạn.',
+        en: 'Core synergies pair local regulatory and sales execution with international mixed-use placemaking; primary execution risks center on land-use fee settlement timelines and medium-term financing costs.',
+        zh: '核心协同在于本土合规销售能力与国际商业运营标准的结合；主要风险点集中在土地出让金清算节奏与中期融资成本。',
+      },
+      dccTakeaway: {
+        vi: 'Các nhà phát triển có bảng cân đối sạch nên ưu tiên cấu trúc đồng đầu tư (co-investment) 25–49% tại các dự án lõi đã rõ quy hoạch thay vì dàn trải quỹ đất vùng ven thiếu hạ tầng.',
+        en: 'Well-capitalized developers should prioritize 25–49% co-investment structures in core-location projects with clear zoning rather than spreading capital across peripheral land banks.',
+        zh: '资产负债表稳健的开发商应优先布局核心区位25%–49%联合投资结构，而非分散资金于缺乏配套的远郊地块。',
+      },
+    },
+  },
+  {
+    id: 'vn-15',
+    slug: 'keppel-thoai-40-phan-tram-co-phan-empire-city-270-trieu-usd-tai-cau-truc-von-2026',
+    region: 'vietnam',
+    category: 'real_estate',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '~$270 Million',
+    acquirer: 'Vietnamese Domestic Consortium',
+    target: 'Empire City HCMC (40% Stake from Keppel)',
+    dealStatus: {
+      vi: 'Tái cơ cấu danh mục (Q4/2026)',
+      en: 'Portfolio Recycling (Q4 2026)',
+      zh: '资产组合重组（2026年第四季度）',
+    },
+    officialSource: 'Tien Phong · Tin Nhanh Chung Khoan · JLL Vietnam',
+    featured: true,
+    title: {
+      vi: 'Keppel (Singapore) thoái 40% cổ phần Empire City trị giá ~270 triệu USD: Chiến lược tái phân bổ vốn ngoại tại Việt Nam cuối 2026',
+      en: 'Keppel Divests 40% Stake in Empire City (~$270M): Decoding Foreign Capital Recycling in Late-2026 Vietnam',
+      zh: '吉宝（新加坡）约2.7亿美元出售Empire City 40%股权：解析2026年末外资在越资本再配置战略',
+    },
+    seoDescription: {
+      vi: 'Phân tích thương vụ Keppel thoái 40% cổ phần tại dự án Empire City Thủ Thiêm (~270 triệu USD) cho đối tác trong nước và chiến lược Asset-Light của quỹ ngoại năm 2026.',
+      en: 'Strategic breakdown of Keppel’s ~$270M divestment of its 40% Empire City stake to domestic investors and Singaporean sponsors’ asset-light capital recycling in Vietnam.',
+      zh: '深入剖析吉宝约2.7亿美元向越南本土伙伴转让Empire City 40%股权的交易动因与新加坡机构轻资产化战略。',
+    },
+    seoKeywords: ['Keppel Empire City 2026', 'thoái vốn ngoại Việt Nam', 'M&A bất động sản TP.HCM', 'tái phân bổ vốn', 'DaiChungCapital'],
+    excerpt: {
+      vi: 'Thương vụ Keppel chuyển nhượng 40% cổ phần tại siêu dự án Empire City với giá khoảng 270 triệu USD cho đối tác Việt Nam cho thấy xu hướng xoay vòng vốn sang hạ tầng xanh và data center.',
+      en: 'Keppel’s ~$270 million divestment of its 40% interest in Empire City to a domestic partner highlights institutional sponsors’ pivot toward asset-light fee income, green infrastructure, and digital assets.',
+      zh: '吉宝以约2.7亿美元向本土伙伴转让Empire City 40%股权，体现了国际机构将资金转向轻资产管理、绿色基建与数据中心的战略升级。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Giải mã động thái thoái vốn 270 triệu USD của Keppel tại Empire City',
+          en: '1. Inside Keppel’s ~$270M Empire City Divestment',
+          zh: '1. 解读吉宝2.7亿美元退出Empire City的核心逻辑',
+        },
+        body: {
+          vi: 'Cuối năm 2026, thương vụ tập đoàn Keppel (Singapore) thoái 40% cổ phần tại khu phức hợp biểu tượng Empire City (Thủ Thiêm, TP.HCM) với giá trị ước tính khoảng 270 triệu USD cho đối tác nội địa đã thu hút sự chú ý lớn của giới tài chính khu vực. Đây không phải dấu hiệu rút lui khỏi Việt Nam, mà nằm trong chiến lược toàn cầu của Keppel nhằm hiện thực hóa lợi nhuận từ các tài sản bất động sản truyền thống để chuyển sang mô hình quản lý quỹ nhẹ tài sản (asset-light) và hạ tầng số.',
+          en: 'In late 2026, Singapore’s Keppel agreed to divest its 40% stake in the iconic Empire City mixed-use development in Thu Thiem for roughly $270 million to domestic counterparties. Rather than signaling a retreat from Vietnam, the transaction aligns with Keppel’s global capital-recycling strategy—monetizing mature land-heavy real estate to redeploy into asset-light fund management, sustainable infrastructure, and digital connectivity.',
+          zh: '2026年末，新加坡吉宝集团以约2.7亿美元向越南本土投资方出售胡志明市守添地标项目Empire City 40%股权。这并非撤离越南市场，而是吉宝全球“资本循环”战略的关键一步——兑现传统重资产地产收益，将资金再配置至轻资产基金管理、可持续基建与数字基础设施。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Cơ hội thâu tóm tài sản biểu tượng cho khối doanh nghiệp nội địa',
+          en: '2. A Historic Window for Vietnamese Groups to Acquire Trophy Assets',
+          zh: '2. 越南本土财团承接核心地标资产的历史性窗口',
+        },
+        body: {
+          vi: 'Khi các tập đoàn ngoại thực hiện xoay vòng danh mục cuối năm 2026, các nhà đầu tư Việt Nam có tiềm lực tài chính mạnh đứng trước cơ hội hiếm có để nắm quyền kiểm soát tại những quỹ đất biểu tượng ven sông Sài Gòn. Việc giao dịch thành công ở quy mô hàng trăm triệu USD cũng chứng minh độ sâu thanh khoản của thị trường M&A nội địa đã trưởng thành vượt bậc.',
+          en: 'As international funds rebalance portfolios in late 2026, financially robust Vietnamese groups gain rare access to controlling or anchor stakes in trophy Saigon Riverfront developments. Closing transactions of this scale domestically underscores the growing maturity and liquidity depth of Vietnam’s local capital pools.',
+          zh: '随着国际基金在2026年末加速调仓，资金实力雄厚的越南本土企业迎来接盘西贡河畔地标项目的稀缺窗口，数亿美元级本土交割也证明越南内部资本池的流动性深度已显著提升。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thương vụ thể hiện sự bổ trợ hoàn hảo: bên bán ngoại tối ưu ROE bằng chiến lược tái phân bổ vốn, trong khi bên mua nội sở hữu tài sản biểu tượng có biên độ tăng giá dài hạn theo hạ tầng Thủ Thiêm.',
+        en: 'A textbook win-win capital rotation: the foreign sponsor optimizes ROE via capital recycling, while the domestic buyer secures a trophy riverfront asset poised for long-term Thu Thiem appreciation.',
+        zh: '这是一场典型的双赢资本轮动：外资方通过资本循环提升净资产收益率，本土买方则锁定守添板块长期增值红利。',
+      },
+      valuationAndStructure: {
+        vi: 'Giao dịch chuyển nhượng cổ phần ở cấp độ pháp nhân dự án giúp tối ưu thời gian đóng giao dịch (closing) và kế thừa trọn vẹn quy hoạch, thương hiệu đã định vị của Empire City.',
+        en: 'Executing via project-company share transfer streamlines closing timelines while preserving Empire City’s established master plan and luxury brand equity.',
+        zh: '通过项目公司股权转让完成交割，大幅缩短交易周期，并完整延续Empire City既有规划与高端品牌溢价。',
+      },
+      synergyAndRisks: {
+        vi: 'Điểm then chốt hậu M&A là duy trì chuẩn mực thiết kế, quản lý vận hành quốc tế và cấu trúc đòn bẩy hợp lý trong các giai đoạn phát triển tiếp theo của dự án.',
+        en: 'Post-closing priorities center on maintaining international design and property management standards while pacing debt leverage across subsequent development phases.',
+        zh: '投后管理的关键在于延续国际级设计与物业运营标准，并在后续分期开发中保持审慎的财务杠杆节奏。',
+      },
+      dccTakeaway: {
+        vi: 'Làn sóng thoái vốn tái cơ cấu của các quỹ Singapore, Nhật Bản và Hàn Quốc cuối 2026 – đầu 2027 là mỏ vàng cho các doanh nghiệp Việt Nam chuẩn bị sẵn hạn mức tín dụng và đội ngũ thẩm định M&A chuyên nghiệp.',
+        en: 'Portfolio recycling by Singaporean, Japanese, and Korean funds across late 2026–2027 creates an exceptional acquisition pipeline for Vietnamese buyers with ready credit lines and institutional due diligence teams.',
+        zh: '2026年末至2027年初新加坡、日本与韩国机构的资产调仓潮，将为备妥授信额度与专业尽调团队的越南买方带来绝佳并购机遇。',
+      },
+    },
+  },
+  {
+    id: 'vn-16',
+    slug: 'lan-song-ma-bat-dong-san-cong-nghiep-xanh-esg-va-nang-luong-tai-tao-viet-nam-2026',
+    region: 'vietnam',
+    category: 'energy_infra',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '$50M – $200M+ / Deal',
+    acquirer: 'Global ESG Funds & Regional Industrial Developers',
+    target: 'Eco-Industrial Parks, Data Centers & Rooftop Solar Vietnam',
+    dealStatus: {
+      vi: 'Xu hướng chủ đạo (Cuối 2026)',
+      en: 'Active Deal Wave (Late 2026)',
+      zh: '核心交易浪潮（2026年末）',
+    },
+    officialSource: 'JLL Vietnam · Avison Young · Saigon Ratings',
+    featured: true,
+    title: {
+      vi: 'M&A Bất Động Sản Công Nghiệp Xanh Chuẩn ESG & Hạ Tầng Năng Lượng Việt Nam Cuối 2026: Đón Sóng Bán Dẫn & Data Center',
+      en: 'Vietnam Green Industrial Real Estate & Energy M&A in Late 2026: Capturing Semiconductor & Data Center Demand',
+      zh: '2026年末越南ESG绿色工业地产与能源并购潮：承接半导体与数据中心需求',
+    },
+    seoDescription: {
+      vi: 'Cập nhật xu hướng M&A bất động sản công nghiệp chuẩn xanh LEED, năng lượng tái tạo áp mái và trung tâm dữ liệu (Data Center) tại Việt Nam cuối 2026.',
+      en: 'Deep-dive analysis of late-2026 M&A across LEED-certified eco-industrial parks, onsite renewable energy, and hyperscale data centers in Vietnam.',
+      zh: '深入解析2026年末越南LEED绿色生态工业园、屋顶光伏与超大规模数据中心领域的并购估值逻辑与外资偏好。',
+    },
+    seoKeywords: ['M&A bất động sản công nghiệp 2026', 'khu công nghiệp xanh ESG', 'M&A năng lượng Việt Nam', 'data center Việt Nam', 'vốn FDI bán dẫn'],
+    excerpt: {
+      vi: 'Các quỹ ngoại đang rời bỏ tài sản công nghiệp cũ còn thời hạn thuê dưới 20 năm để đổ vốn M&A vào khu công nghiệp sinh thái chuẩn LEED, điện áp mái và hạ tầng Data Center tại Việt Nam.',
+      en: 'Foreign institutional funds are rotating out of legacy industrial assets with <20 years remaining land lease to acquire LEED-certified eco-industrial parks, onsite solar, and AI-ready data center sites in Vietnam.',
+      zh: '国际机构正加速退出剩余租期不足20年的传统工业资产，转而通过并购布局越南LEED生态工业园、厂区绿电与AI数据中心资产。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Dịch chuyển khẩu vị quỹ ngoại: Thoái tài sản cũ, săn quỹ đất công nghiệp chuẩn ESG',
+          en: '1. Institutional Rotation: Exiting Short-Lease Legacy Parks for ESG-Grade Assets',
+          zh: '1. 机构偏好转向：退出短租期旧园区，竞逐ESG标准新资产',
+        },
+        body: {
+          vi: 'Báo cáo từ JLL, Avison Young và Saigon Ratings cuối năm 2026 ghi nhận sự phân hóa rõ rệt trong M&A bất động sản công nghiệp Việt Nam. Nhiều quỹ đầu tư Singapore, Nhật Bản và Hàn Quốc chủ động tái cơ cấu, cân nhắc thoái vốn khỏi các nhà xưởng cũ có thời hạn sử dụng đất còn lại dưới 20 năm để chuyển dòng tiền sang các khu công nghiệp sinh thái mới, kho vận thông minh đạt chứng chỉ LEED và quỹ đất phát triển trung tâm dữ liệu (Data Center) dọc hành lang Vành đai 3 và cao tốc Biên Hòa – Vũng Tàu.',
+          en: 'Late-2026 reports from JLL, Avison Young, and Saigon Ratings highlight a sharp bifurcation in Vietnam’s industrial M&A. Singaporean, Japanese, and Korean funds are actively divesting legacy industrial facilities with under 20 years of remaining land tenure to redeploy into new eco-industrial parks, LEED-certified smart logistics, and data center campuses along Ho Chi Minh City Ring Road 3 and the Bien Hoa–Vung Tau corridor.',
+          zh: '仲量联行、高力国际与西贡评级在2026年末的报告显示，越南工业地产并购呈现明显分化：新加坡、日本与韩国基金正有序退出剩余土地使用权不足20年的老旧厂房，将资金投向胡志明市三环路及边和—头顿走廊沿线的生态工业园、LEED智慧物流与数据中心项目。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Năng lượng sạch tại chỗ: "Chìa khóa định giá" trong mọi thương vụ M&A công nghiệp 2026',
+          en: '2. Onsite Clean Energy: The Decisive Valuation Multiplier in 2026',
+          zh: '2. 园区直供绿电：2026年工业并购的核心估值乘数',
+        },
+        body: {
+          vi: 'Trước yêu cầu khắt khe về phát thải carbon và nguồn điện ổn định 24/7 từ các tập đoàn điện tử, bán dẫn và AI toàn cầu vào Việt Nam, hạ tầng điện mặt trời áp mái, hệ thống lưu trữ năng lượng (BESS) và cơ chế mua bán điện trực tiếp (DPPA) đã trở thành tiêu chí thẩm định sống còn. Các khu công nghiệp tích hợp sẵn giải pháp năng lượng xanh đang đạt mức định giá EV/EBITDA cao hơn 15–25% so với mô hình truyền thống.',
+          en: 'Driven by strict carbon-neutrality mandates and 24/7 power reliability requirements from global semiconductor, electronics, and AI tenants entering Vietnam, onsite rooftop solar, BESS storage, and DPPA readiness have become decisive due diligence hurdles. Eco-industrial assets with integrated clean-power infrastructure now command a 15–25% EV/EBITDA valuation premium over conventional parks.',
+          zh: '面对全球半导体、电子制造及AI巨头对零碳排放与7×24小时稳定供电的严苛要求，屋顶光伏、储能系统（BESS）及直购绿电（DPPA）能力已成为尽职调查的核心门槛，具备绿色能源配套的园区正享受15%–25%的EV/EBITDA估值溢价。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Sự giao thoa giữa bất động sản công nghiệp và năng lượng tái tạo (Industrial + Energy Convergence) là phân khúc có tốc độ hấp thụ vốn ngoại nhanh nhất Việt Nam giai đoạn 2026–2028.',
+        en: 'The convergence of green industrial real estate and onsite renewable energy represents Vietnam’s highest-conviction cross-border M&A vertical for 2026–2028.',
+        zh: '绿色工业地产与厂区可再生能源的深度融合，是2026–2028年越南跨境并购确定性最高的核心赛道。',
+      },
+      valuationAndStructure: {
+        vi: 'Các thương vụ phổ biến theo cấu trúc Platform Joint Venture (liên doanh phát triển nền tảng) kèm điều khoản earn-out gắn với cột mốc chứng chỉ LEED, tỷ lệ lấp đầy và công suất điện sạch đấu nối.',
+        en: 'Transactions increasingly utilize platform joint-venture structures with earn-out tranches tied to LEED certification milestones, occupancy hurdles, and commissioned clean-power capacity.',
+        zh: '主流交易多采用平台型合资（Platform JV）结构，并将对赌条款与LEED认证节点、出租率及绿电并网容量直接挂钩。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro cần kiểm soát chặt gồm quy hoạch lưới điện truyền tải địa phương, thời hạn thuê đất còn lại tối thiểu 35–40 năm và thủ tục chuyển đổi đất sạch giải phóng mặt bằng.',
+        en: 'Key underwriting risks include local grid interconnection bottlenecks, ensuring a minimum 35–40 year remaining land lease, and clean land-clearance documentation.',
+        zh: '核心尽调风控点在于区域电网接入容量、确保35–40年以上剩余土地租期以及完整的净地拆迁合规文件。',
+      },
+      dccTakeaway: {
+        vi: 'Chủ đầu tư khu công nghiệp tại Việt Nam muốn gọi vốn ngoại hoặc thoái vốn giá cao năm 2027 cần tích hợp lộ trình ESG, điện áp mái và hạ tầng điện dự phòng cho khách thuê công nghệ cao ngay từ khâu thiết kế.',
+        en: 'Vietnamese industrial park owners targeting premium foreign capital or exits in 2027 should embed ESG certification, rooftop solar, and high-reliability power infrastructure from master-planning stage.',
+        zh: '计划在2027年引入外资或实现高溢价退出的越南工业园业主，应在规划初期即嵌入ESG认证、屋顶光伏与高可靠供电方案。',
+      },
+    },
+  },
+  {
     id: 'vn-01',
     slug: 'vinfast-thau-tom-100-co-phan-bds-ngoc-hoi-1-2-ty-usd-2026',
     region: 'vietnam',
@@ -1054,6 +1300,268 @@ export const VIETNAM_NEWS_2026: NewsArticle[] = [
         vi: 'Dòng vốn định chế Nhật Bản và Hàn Quốc vẫn đang tích cực săn tìm các định chế tài chính, công ty tài chính tiêu dùng, bảo hiểm phi nhân thọ và fintech có giấy phép sạch tại Việt Nam. DaiChungCapital hỗ trợ trọn gói quy trình thẩm định pháp lý chuyên ngành (Bộ Tài chính / NHNN) và kết nối trực tiếp cấp Ban điều hành tại Tokyo – Seoul.',
         en: 'Japanese and Korean financial groups remain active buyers for licensed Vietnamese insurers, consumer-finance firms, and fintechs. DaiChungCapital guides regulatory approvals (MoF/SBV) and direct Tokyo–Seoul C-suite outreach.',
         zh: '日韩金融机构仍在积极搜寻越南持牌保险、消金及金融科技标的。DaiChungCapital提供越南财政部/央行审批辅导及直通东京、首尔总部高管的跨境撮合服务。',
+      },
+    },
+  },
+  {
+    id: 'vn-14',
+    slug: 'dong-von-ma-bat-dong-san-cong-nghiep-data-center-viet-nam-quy-4-2026',
+    region: 'vietnam',
+    category: 'real_estate',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '$350M – $600M Pipeline',
+    acquirer: 'Singapore, Japan & Korea Institutional Logistics / Data Center Funds',
+    target: 'Southern & Northern Vietnam Industrial Parks & Hyperscale Landbanks',
+    dealStatus: {
+      vi: 'Tâm điểm M&A Q4/2026',
+      en: 'Q4 2026 Active M&A Wave',
+      zh: '2026年第四季度并购焦点',
+    },
+    officialSource: 'Vietnam Investment Review (VIR) · CBRE Vietnam · DaiChungCapital Research',
+    featured: true,
+    title: {
+      vi: 'Làn Sóng M&A Bất Động Sản Công Nghiệp & Data Center Việt Nam Q4/2026: Dòng Vốn Singapore – Nhật – Hàn Săn Quỹ Đất Sạch',
+      en: 'Vietnam Industrial Real Estate & Data Center M&A Wave (Q4 2026): Singapore, Japan & Korea Funds Target Clean Landbanks',
+      zh: '2026年Q4越南工业地产与数据中心并购潮：新加坡与日韩机构资本竞逐净地资产',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu xu hướng M&A bất động sản công nghiệp, kho vận logistics xanh và quỹ đất Data Center tại Việt Nam tháng 12/2026 dành cho nhà đầu tư định chế.',
+      en: 'Institutional analysis of Vietnam industrial real estate, green logistics, and hyperscale data center M&A trends in December 2026.',
+      zh: '深度解析2026年12月越南工业园区、绿色物流仓储及超大规模数据中心并购估值与跨境架构。',
+    },
+    seoKeywords: [
+      'M&A bất động sản công nghiệp Việt Nam 2026',
+      'M&A Data Center Việt Nam',
+      'quỹ đất khu công nghiệp phía Nam',
+      'vốn FDI logistics Việt Nam 2026',
+      'DaiChungCapital M&A',
+    ],
+    excerpt: {
+      vi: 'Bước vào tháng 12/2026, bất động sản công nghiệp thế hệ mới, nhà xưởng xây sẵn chuẩn LEED và quỹ đất phát triển Data Center tại TP.HCM, Đồng Nai, Bình Dương và Bắc Ninh trở thành phân khúc M&A sôi động nhất Việt Nam.',
+      en: 'In December 2026, next-generation industrial parks, LEED-certified ready-built factories, and hyperscale Data Center landbanks across HCMC, Dong Nai, Binh Duong, and Bac Ninh lead Vietnam’s institutional M&A pipeline.',
+      zh: '步入2026年12月，胡志明市、同奈、平阳及北宁的新一代工业园、LEED认证标准厂房与数据中心净地成为越南最活跃的机构并购赛道。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Vì sao quỹ đất KCN sạch và Data Center dẫn dắt M&A Việt Nam cuối 2026?',
+          en: '1. Why Ready-to-Build Industrial Parks & Data Centers Lead Late-2026 Vietnam M&A',
+          zh: '1. 为何净地工业园与数据中心领跑2026年底越南并购市场',
+        },
+        body: {
+          vi: 'Sau khi Luật Đất đai và Luật Viễn thông sửa đổi (cho phép sở hữu 100% vốn ngoại đối với dịch vụ trung tâm dữ liệu) đi vào thực thi ổn định, dòng vốn ngoại từ Singapore, Nhật Bản và Hàn Quốc chuyển mạnh từ phát triển mới (greenfield) sang mua lại dự án đã hoàn thiện pháp lý 1/500, đền bù giải phóng mặt bằng và có trạm biến áp công suất lớn. Tỷ lệ lấp đầy tại các KCN trọng điểm phía Nam duy trì trên 88% tạo áp lực săn tìm tài sản hiện hữu.',
+          en: 'Following full implementation of Vietnam’s amended Land Law and Telecom Law—allowing 100% foreign ownership in data center services—Singaporean, Japanese, and Korean funds increasingly favor M&A over greenfield development. Acquiring entitled landbanks with 1/500 masterplans, cleared compensation, and dedicated high-voltage substations cuts 24–36 months off time-to-market.',
+          zh: '随着越南新《土地法》及允许外资100%持股数据中心的新《电信法》全面落地，新加坡及日韩基金明显偏好通过并购获取已完成1/500详规、征地清表及高容量变电站配套的成熟工业资产，以缩短24–36个月开发周期。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Cấu trúc định giá và tiêu chuẩn thẩm định của bên mua định chế',
+          en: '2. Institutional Valuation Benchmarks & Technical Due Diligence Standards',
+          zh: '2. 机构买方的估值标尺与技术尽调标准',
+        },
+        body: {
+          vi: 'Đối với danh mục kho vận và nhà xưởng đang vận hành, nhà đầu tư định chế áp dụng tỷ suất vốn hóa (Cap Rate) mục tiêu 7,25% – 8,25%/năm với hợp đồng thuê dài hạn gắn chỉ số USD. Đối với quỹ đất Data Center tại khu vực TP.HCM – Long Thành – Bình Dương, yếu tố quyết định giao dịch không chỉ là giá đất/m² mà là cam kết đấu nối điện lưới ổn định từ 30MW – 100MW và lộ trình sử dụng năng lượng tái tạo (DPPA).',
+          en: 'For stabilized logistics and ready-built factory portfolios, institutional buyers underwrite 7.25%–8.25% exit cap rates backed by USD-indexed leases. For Data Center sites across HCMC–Long Thanh–Binh Duong, deal certainty hinges on verified 30MW–100MW grid capacity and DPPA clean-power access.',
+          zh: '针对成熟物流及标准厂房资产包，机构买方普遍按7.25%–8.25%资本化率（Cap Rate）结合美元锚定租约定价；而数据中心并购的核心决胜项在于30MW–100MW稳定并网容量及DPPA绿电直购通道。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'M&A bất động sản công nghiệp Việt Nam cuối 2026 không còn là câu chuyện "mua đất chờ tăng giá" mà là cuộc đua sở hữu hạ tầng năng lượng, logistics xanh và chứng chỉ ESG để phục vụ chuỗi cung ứng bán dẫn – AI toàn cầu.',
+        en: 'Late-2026 Vietnam industrial M&A has evolved from land banking into an institutional race for power-secured, ESG-compliant infrastructure serving semiconductor and AI supply chains.',
+        zh: '2026年底越南工业地产并购已从传统囤地逻辑升级为围绕电力保障、ESG绿色认证及半导体/AI供应链基础设施的机构竞赛。',
+      },
+      valuationAndStructure: {
+        vi: 'Các giao dịch quy mô 30–150 triệu USD thường được cấu trúc theo hình thức chuyển nhượng cổ phần công ty dự án (SPV Share Transfer) kết hợp cơ chế thanh toán theo mốc pháp lý (Milestone Escrow) gắn với giấy chứng nhận quyền sử dụng đất và giấy phép xây dựng.',
+        en: 'Transactions in the $30M–$150M bracket predominantly utilize SPV share transfers paired with milestone escrow tranches tied to Land Use Rights Certificates (LURC) and construction permits.',
+        zh: '3000万–1.5亿美元规模交易普遍采用项目公司股权转让（SPV Share Transfer），并结合与土地使用权证（红本）及施工许可挂钩的里程碑托管付款机制。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro lớn nhất nằm ở chi phí tiền sử dụng đất theo bảng giá đất mới 2026 và thời gian phê duyệt phòng cháy chữa cháy (PCCC) cho kho cao tầng/Data Center. Bên bán cần chuẩn hóa đầy đủ hồ sơ pháp lý trước khi mở Virtual Data Room (VDR).',
+        en: 'Primary execution risks involve land-use fee recalculations under the 2026 land price framework and fire-safety (PCCC) approvals for multi-story warehouses and data centers. Pre-VDR legal readiness is decisive.',
+        zh: '主要执行风险集中在2026年新地价框架下的土地出让金重估，以及高层仓库和数据中心的消防（PCCC）审批周期，卖方需在开启VDR前完成法律合规整改。',
+      },
+      dccTakeaway: {
+        vi: 'DaiChungCapital hiện đang nắm giữ nhiều ủy thác (mandates) tìm mua quỹ đất KCN sạch từ 20–100 ha và nhà xưởng đang cho thuê tại Đồng Nai, Bình Dương, Long An, Bà Rịa – Vũng Tàu và Bắc Ninh. Chủ đầu tư có quỹ đất pháp lý rõ ràng có thể kết nối trực tiếp để thẩm định định giá kín.',
+        en: 'DaiChungCapital holds active buy-side mandates for 20–100 ha entitled industrial landbanks and income-producing factories across Dong Nai, Binh Duong, Long An, Ba Ria–Vung Tau, and Bac Ninh.',
+        zh: 'DaiChungCapital目前持有多个活跃买方委托，寻购同奈、平阳、隆安、巴地头顿及北宁地区20–100公顷权属清晰工业净地及成熟厂房资产。',
+      },
+    },
+  },
+  {
+    id: 'vn-15',
+    slug: 'xu-huong-ma-y-te-tu-nhan-benh-vien-chuyen-khoa-viet-nam-cuoi-2026',
+    region: 'vietnam',
+    category: 'healthcare',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '$25M – $120M Deals',
+    acquirer: 'Regional Healthcare PE Funds & ASEAN Hospital Groups',
+    target: 'Vietnamese Private Specialty Hospitals & Diagnostic Chains',
+    dealStatus: {
+      vi: 'Tăng tốc hợp nhất Q4/2026',
+      en: 'Active Consolidation (Q4 2026)',
+      zh: '2026年Q4加速整合',
+    },
+    officialSource: 'DealStreetAsia · Grant Thornton Vietnam · DaiChungCapital Research',
+    title: {
+      vi: 'M&A Y Tế Tư Nhân & Chuỗi Phòng Khám Chuyên Khoa Việt Nam Cuối 2026: Làn Sóng Hợp Nhất Từ Các Quỹ Private Equity Khu Vực',
+      en: 'Vietnam Private Healthcare & Specialty Hospital M&A (Late 2026): Regional PE Funds Drive Platform Consolidation',
+      zh: '2026年底越南民营医疗与专科医院并购：区域PE基金推动平台化整合',
+    },
+    seoDescription: {
+      vi: 'Cập nhật xu hướng M&A bệnh viện tư nhân, chuỗi phòng khám chuyên khoa mắt, ung bướu, sản nhi và chẩn đoán hình ảnh tại Việt Nam tháng 12/2026.',
+      en: 'Latest December 2026 insights on private hospital, ophthalmology, oncology, maternity, and diagnostic chain M&A in Vietnam.',
+      zh: '深度解析2026年12月越南民营医院、眼科、妇产、肿瘤及医学影像连锁的并购逻辑与EV/EBITDA估值区间。',
+    },
+    seoKeywords: [
+      'M&A y tế Việt Nam 2026',
+      'M&A bệnh viện tư nhân TP.HCM',
+      'quỹ Private Equity đầu tư y tế Việt Nam',
+      'định giá bệnh viện tư nhân',
+      'chuyển nhượng phòng khám chuyên khoa',
+    ],
+    excerpt: {
+      vi: 'Y tế tư nhân tiếp tục là "pháo đài phòng thủ" thu hút mạnh nhất dòng vốn Private Equity Singapore, Thái Lan và Nhật Bản tại Việt Nam cuối 2026, tập trung vào các chuyên khoa sâu có biên EBITDA cao.',
+      en: 'Private healthcare remains Vietnam’s premier defensive M&A sector in late 2026, drawing Singaporean, Thai, and Japanese PE capital into high-margin specialty hospitals and diagnostic chains.',
+      zh: '民营医疗持续稳居2026年底越南最具防御性的并购赛道，吸引新加坡、泰国与日本PE资本重仓高利润率专科医院及影像诊断连锁。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Nhu cầu chăm sóc sức khỏe chất lượng cao thúc đẩy sóng hợp nhất (Roll-up)',
+          en: '1. Rising Middle-Class Demand Fuels Specialty Roll-Up Strategies',
+          zh: '1. 中产阶级医疗升级驱动专科连锁“并购整合”战略',
+        },
+        body: {
+          vi: 'Tại TP.HCM, Hà Nội và các đô thị vệ tinh, tỷ lệ chi tiêu y tế tự chi trả của tầng lớp trung lưu tăng trưởng kép trên 12%/năm, trong khi các bệnh viện công tuyến cuối luôn trong tình trạng quá tải. Các quỹ đầu tư chuyên ngành y tế khu vực đang theo đuổi chiến lược "Buy-and-Build": mua cổ phần chi phối tại một bệnh viện tư nhân 100–250 giường làm nền tảng (platform), sau đó M&A bổ sung các phòng khám vệ tinh về mắt, sản nhi, cơ xương khớp và xét nghiệm.',
+          en: 'With Vietnam’s middle-class out-of-pocket healthcare spending compounding above 12% annually amid public-hospital overcrowding, regional PE funds are executing classic buy-and-build playbooks—anchoring on 100–250 bed private hospitals and rolling up ophthalmology, maternity, orthopedics, and lab clinics.',
+          zh: '在公立三甲医院持续超负荷、越南中产自费医疗支出年复合增速超12%的背景下，区域医疗PE基金正大力推进“Buy-and-Build”策略：先控股一家100–250床位综合民营医院作为平台，再并购整合眼科、妇产、骨科与检验中心。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Bội số định giá EV/EBITDA và yêu cầu minh bạch doanh thu',
+          en: '2. EV/EBITDA Multiples & Revenue Quality Benchmarks',
+          zh: '2. EV/EBITDA估值倍数与财务透明度要求',
+        },
+        body: {
+          vi: 'Các hệ thống bệnh viện chuyên khoa có tốc độ tăng trưởng doanh thu >20%/năm, hệ thống quản trị HIS/EMR số hóa đầy đủ và báo cáo tài chính kiểm toán Big4 thường đạt mức định giá 12x – 16x EV/EBITDA. Ngược lại, các phòng khám đơn lẻ phụ thuộc quá lớn vào uy tín cá nhân của một bác sĩ sáng lập thường bị chiết khấu định giá từ 25% – 35% do rủi ro nhân sự chủ chốt (Key-man Risk).',
+          en: 'Specialty platforms delivering >20% annual revenue growth with digitized HIS/EMR systems and Big4-audited financials routinely command 12x–16x EV/EBITDA. Single-site clinics overly reliant on a founder-physician face 25%–35% key-man valuation discounts.',
+          zh: '具备年营收增速超20%、数字化HIS/EMR系统及四大审计财报的专科平台，通常可获得12x–16x EV/EBITDA估值；而过度依赖单一创始医生的单体诊所则往往面临25%–35%的关键人折价。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Y tế tư nhân Việt Nam giai đoạn 2026–2028 là thị trường "vàng" cho dòng vốn tăng trưởng vì tính kháng chu kỳ kinh tế cao, dòng tiền mặt thu ngay và dư địa mở rộng chuỗi ra các tỉnh thành cấp 2 còn rất lớn.',
+        en: 'Vietnam’s 2026–2028 private healthcare market offers rare counter-cyclical resilience, immediate cash conversion, and vast white-space expansion across Tier-2 cities.',
+        zh: '2026–2028年越南民营医疗兼具强抗周期属性、即时现金回收能力及二线城市广阔扩张空间，是区域成长型资本的核心配置方向。',
+      },
+      valuationAndStructure: {
+        vi: 'Cấu trúc giao dịch phổ biến là mua 51% – 70% cổ phần kèm quyền chọn mua phần còn lại (Call Option) trong 3–5 năm dựa trên EBITDA thực tế (Earn-out), giúp gắn chặt lợi ích của đội ngũ bác sĩ sáng lập trong giai đoạn mở rộng.',
+        en: 'Typical structures pair a 51%–70% controlling buyout with 3–5 year EBITDA-linked earn-outs and call options to keep founding clinicians aligned during multi-site scaling.',
+        zh: '主流交易架构为收购51%–70%控股权，搭配3–5年期与实际EBITDA挂钩的对赌条款（Earn-out）及剩余股权认购期权，以深度绑定创始医生团队。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro cốt lõi cần xử lý trong thẩm định pháp lý là giấy phép hoạt động khám chữa bệnh gắn với pháp nhân, chứng chỉ hành nghề bác sĩ, tuân thủ thanh toán BHYT và tách bạch tài sản bất động sản bệnh viện với pháp nhân vận hành (PropCo vs OpCo).',
+        en: 'Key legal due diligence hurdles include entity-tied medical operating licenses, physician credentials, social-insurance reimbursement compliance, and cleanly separating hospital real estate from operations (PropCo vs. OpCo).',
+        zh: '尽调重点在于医疗执业许可证的法人归属、医师执业资质合规、医保结算规范，以及医院物业与运营主体（PropCo与OpCo）的清晰拆分。',
+      },
+      dccTakeaway: {
+        vi: 'Các chủ sở hữu bệnh viện tư nhân, chuỗi nha khoa, thẩm mỹ y khoa và trung tâm chẩn đoán tại Việt Nam nên chuẩn hóa cấu trúc OpCo/PropCo và hệ thống tài chính trước 6–12 tháng khi tiếp cận quỹ ngoại. DaiChungCapital tư vấn trọn gói chuẩn bị hồ sơ đầu tư (Vendor Due Diligence) và đấu thầu kín đa quỹ.',
+        en: 'Vietnamese hospital, dental, and diagnostic founders should structure OpCo/PropCo separation and financial readiness 6–12 months before approaching foreign PE. DaiChungCapital leads vendor due diligence and competitive multi-fund processes.',
+        zh: '建议越南民营医院、口腔及检验中心创始人在接洽外资PE前6–12个月完成OpCo/PropCo架构梳理与财务规范。DaiChungCapital提供全流程卖方尽调与多基金竞价对接。',
+      },
+    },
+  },
+  {
+    id: 'vn-16',
+    slug: 'chuyen-dich-ma-nang-luong-tai-tao-co-che-dppa-viet-nam-2026',
+    region: 'vietnam',
+    category: 'energy_infra',
+    publishedDate: '2026-12-04',
+    readTimeMin: 6,
+    dealValue: '$50M – $300M Portfolios',
+    acquirer: 'ASEAN, European & Japanese Infrastructure & Energy Funds',
+    target: 'Vietnam Wind, C&I Rooftop Solar & Storage Portfolios',
+    dealStatus: {
+      vi: 'Tái định giá mạnh cuối 2026',
+      en: 'Re-rating Under DPPA (Dec 2026)',
+      zh: '2026年底DPPA驱动重估',
+    },
+    officialSource: 'Ministry of Industry and Trade (MOIT) · Reuters · DaiChungCapital Research',
+    title: {
+      vi: 'Sóng M&A Năng Lượng Tái Tạo Việt Nam Cuối 2026 Sau Cơ Chế DPPA: Định Giá Lại Điện Gió & Điện Mặt Trời Áp Mái KCN',
+      en: 'Vietnam Renewable Energy M&A Under DPPA (Late 2026): Re-Rating Wind & C&I Rooftop Solar Portfolios',
+      zh: 'DPPA机制落地后的2026年底越南新能源并购潮：风电与工商业屋顶光伏资产重估',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu thị trường M&A năng lượng tái tạo Việt Nam tháng 12/2026 sau khi cơ chế mua bán điện trực tiếp (DPPA) đi vào thực tế cho doanh nghiệp FDI.',
+      en: 'December 2026 M&A briefing on Vietnam’s Direct Power Purchase Agreement (DPPA) rollout and its valuation impact on wind and C&I rooftop solar assets.',
+      zh: '深度解读2026年12月越南直接购电协议（DPPA）实操落地对风电及工业园区屋顶光伏并购估值的影响。',
+    },
+    seoKeywords: [
+      'M&A năng lượng tái tạo Việt Nam 2026',
+      'cơ chế DPPA Việt Nam',
+      'mua bán dự án điện gió Việt Nam',
+      'điện mặt trời áp mái KCN M&A',
+      'quỹ hạ tầng năng lượng Việt Nam',
+    ],
+    excerpt: {
+      vi: 'Việc triển khai thực tế cơ chế mua bán điện trực tiếp (DPPA) cho các nhà máy FDI lớn tại Việt Nam cuối năm 2026 đang khơi thông hàng loạt thương vụ M&A danh mục điện gió trên bờ, điện mặt trời áp mái KCN và hệ thống lưu trữ BESS.',
+      en: 'Practical rollout of Vietnam’s Direct Power Purchase Agreement (DPPA) for large FDI manufacturers in late 2026 is unlocking major M&A deals across onshore wind, C&I rooftop solar, and BESS storage portfolios.',
+      zh: '2026年底越南针对大型FDI制造企业的直接购电协议（DPPA）进入实质落地阶段，正全面激活陆上风电、工商业屋顶光伏及储能（BESS）资产包的并购交易。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Cơ chế DPPA tháo gỡ điểm nghẽn lớn nhất cho dòng vốn năng lượng ngoại',
+          en: '1. How DPPA Unlocks Bankability for International Infrastructure Capital',
+          zh: '1. DPPA机制如何打通外资能源基金的核心融资堵点',
+        },
+        body: {
+          vi: 'Trong giai đoạn 2022–2024, nhiều nhà đầu tư năng lượng quốc tế tạm chững lại tại Việt Nam do rủi ro cắt giảm công suất (curtailment) và cơ chế giá điện chuyển tiếp. Đến cuối năm 2026, khi các tập đoàn sản xuất toàn cầu tại Việt Nam (điện tử, dệt may, da giày, bán dẫn) bắt buộc phải chứng minh chứng chỉ năng lượng xanh (RE100) để đáp ứng cơ chế CBAM của EU, hợp đồng mua bán điện trực tiếp DPPA đã tạo ra dòng tiền ổn định, minh bạch và có khả năng vay vốn quốc tế (bankable) trở lại.',
+          en: 'After years of hesitation over curtailment and transitional tariffs, late-2026 DPPA contracts with RE100-committed multinationals—driven by EU CBAM compliance—are restoring bankability and predictable USD-linked cash flows for foreign infrastructure investors.',
+          zh: '经历此前弃电与过渡电价观望期后，2026年底在欧盟碳边境调节机制（CBAM）与RE100合规倒逼下，越南大型跨国制造企业签订的DPPA绿电长约重新赋予新能源项目高度可融资性。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Hai phân khúc mục tiêu săn đón nhất: Điện mặt trời C&I và Điện gió có lưới ổn định',
+          en: '2. Top Acquisition Targets: C&I Rooftop Portfolios & Low-Curtailment Wind',
+          zh: '2. 两大核心并购标的：工商业屋顶光伏包与低弃电率风电',
+        },
+        body: {
+          vi: 'Các quỹ hạ tầng từ Singapore, Thái Lan, Nhật Bản và châu Âu đang tích cực mua lại các danh mục điện mặt trời áp mái KCN (C&I Rooftop Solar) có tổng công suất từ 30MWp đến 150MWp với khách hàng tiêu thụ điện là doanh nghiệp FDI uy tín. Song song đó, các nhà máy điện gió vận hành thương mại (COD) tại khu vực ít nghẽn lưới ở Tây Nguyên và Đồng bằng sông Cửu Long trở thành tâm điểm chuyển nhượng giữa các nhà phát triển nội địa cần tái cơ cấu nợ và quỹ hạ tầng dài hạn có chi phí vốn thấp.',
+          en: 'Infrastructure funds from Singapore, Thailand, Japan, and Europe are aggressively acquiring 30MWp–150MWp C&I rooftop solar portfolios serving creditworthy FDI tenants, alongside operating wind farms in low-congestion corridors of the Central Highlands and Mekong Delta.',
+          zh: '新加坡、泰国、日本及欧洲基础设施基金正积极收购30MWp–150MWp规模、服务优质FDI租户的工商业屋顶光伏资产包，同时瞄准西原与湄公河三角洲低限电走廊的已并网风电场。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thị trường M&A năng lượng Việt Nam cuối 2026 vận hành theo logic "chênh lệch chi phí vốn" (Cost-of-Capital Arbitrage): nhà phát triển nội địa chịu lãi vay 9–11%/năm bán lại tài sản đã vận hành cho quỹ hạ tầng ngoại có chi phí vốn 5–6%/năm để tái đầu tư vào chu kỳ Quy hoạch Điện VIII điều chỉnh.',
+        en: 'Late-2026 Vietnam energy M&A is driven by cost-of-capital arbitrage: domestic developers carrying 9%–11% debt recycle operating assets to foreign infrastructure funds with 5%–6% capital costs.',
+        zh: '2026年底越南新能源并购的核心驱动力是“资金成本套利”：背负9%–11%融资成本的本土开发商将已投产电站出售给资金成本仅5%–6%的外资基建基金，实现资本循环。',
+      },
+      valuationAndStructure: {
+        vi: 'Mức lợi suất nội bộ mục tiêu (Equity IRR) của bên mua ngoại cho dự án đã COD ổn định dao động 10% – 12% bằng USD (tương đương 1,1 – 1,5 triệu USD/MW tùy công nghệ và cấu trúc nợ). Các thương vụ lớn thường kết hợp tái tài trợ khoản vay dự án (Project Finance Refinancing) ngay tại thời điểm đóng giao dịch.',
+        en: 'Foreign buyers underwrite 10%–12% USD equity IRRs for operating COD portfolios, frequently pairing equity acquisition with simultaneous international project-finance refinancing at closing.',
+        zh: '外资买方对已投产（COD）成熟电站的美元股权IRR要求普遍在10%–12%，大型交易常在交割日同步完成国际低息项目融资置换。',
+      },
+      synergyAndRisks: {
+        vi: 'Điểm thẩm định sống còn bao gồm hồ sơ nghiệm thu PCCC/môi trường, lịch sử sản lượng phát thực tế (P50/P90), điều khoản thanh toán với EVN hoặc khách hàng DPPA và năng lực tích hợp pin lưu trữ BESS trong giai đoạn 2027–2030.',
+        en: 'Critical due diligence items encompass environmental/fire permits, actual P50/P90 generation history, EVN/DPPA payment track records, and BESS battery-storage retrofit readiness for 2027–2030.',
+        zh: '核心尽调要点涵盖环评与消防验收、历史实际发电量（P50/P90）、EVN或DPPA买方回款记录，以及2027–2030年加装BESS储能系统的技术兼容性。',
+      },
+      dccTakeaway: {
+        vi: 'DaiChungCapital tư vấn thoái vốn và gọi vốn đồng đầu tư (co-investment) cho các danh mục năng lượng tái tạo từ 20MW trở lên tại Việt Nam, kết nối trực tiếp với mạng lưới quỹ hạ tầng xanh hàng đầu châu Á và châu Âu.',
+        en: 'DaiChungCapital advises on divestments and co-investment capital raises for 20MW+ Vietnamese renewable portfolios, connecting directly with leading Asian and European green infrastructure funds.',
+        zh: 'DaiChungCapital为20MW以上越南新能源资产包提供退出与联合投资顾问服务，直连亚洲及欧洲顶级绿色基础设施基金网络。',
       },
     },
   },
