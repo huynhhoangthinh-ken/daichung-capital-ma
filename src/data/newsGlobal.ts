@@ -975,4 +975,86 @@ export const GLOBAL_NEWS_2026: NewsArticle[] = [
       },
     },
   },
+  {
+    id: 'gl-13',
+    slug: 'samsung-electronics-thau-tom-modexus-solutions-14-5-ty-usd-lam-mat-ai-data-center-2026',
+    region: 'international',
+    category: 'tech_ai',
+    publishedDate: '2026-12-09',
+    readTimeMin: 6,
+    dealValue: '$14.5 Billion (All-Cash)',
+    acquirer: 'Samsung Electronics (South Korea)',
+    target: 'Modexus Solutions (U.S. Data-Center Cooling & HVAC)',
+    dealStatus: {
+      vi: 'Đã công bố thỏa thuận (Tháng 12/2026)',
+      en: 'Definitive Agreement Announced (Dec 2026)',
+      zh: '已宣布最终协议（2026年12月）',
+    },
+    officialSource: 'Reuters · Bloomberg · DealRoom',
+    featured: true,
+    title: {
+      vi: 'Samsung Electronics chi 14,5 tỷ USD toàn tiền mặt thâu tóm Modexus Solutions: Thương vụ lớn nhất lịch sử Samsung đánh vào hạ tầng làm mát AI Data Center',
+      en: 'Samsung Electronics’ $14.5B All-Cash Acquisition of Modexus Solutions: Its Largest Deal Ever Targets AI Data-Center Cooling',
+      zh: '三星电子145亿美元全现金收购Modexus Solutions：创三星史上最大并购纪录，重仓AI数据中心液冷基础设施',
+    },
+    seoDescription: {
+      vi: 'Phân tích chuyên sâu M&A thương vụ Samsung Electronics mua lại Modexus Solutions (Mỹ) trị giá 14,5 tỷ USD tiền mặt tháng 12/2026 – vượt kỷ lục Harman và đón sóng hạ tầng AI.',
+      en: 'Institutional M&A analysis of Samsung Electronics’ record $14.5B ($267.35/share) all-cash buyout of U.S. data-center cooling leader Modexus Solutions in December 2026.',
+      zh: '深度解析2026年12月三星电子以145亿美元全现金（每股267.35美元）收购美国数据中心冷却龙头Modexus Solutions的战略逻辑与估值体系。',
+    },
+    seoKeywords: ['Samsung Modexus Solutions 2026', 'M&A quốc tế tháng 12 2026', '14,5 tỷ USD', 'AI Data Center Cooling', 'Samsung M&A'],
+    excerpt: {
+      vi: 'Với mức giá 14,5 tỷ USD toàn tiền mặt ($267,35/cổ phiếu) trong tháng 12/2026, Samsung Electronics chính thức phá vỡ kỷ lục thương vụ Harman năm 2017 để thâu tóm gã khổng lồ làm mát trung tâm dữ liệu AI của Mỹ.',
+      en: 'In December 2026, Samsung Electronics agreed to pay $14.5B in cash ($267.35/share) for U.S. data-center cooling specialist Modexus Solutions—surpassing its 2017 Harman buyout as the largest M&A in Samsung’s history.',
+      zh: '2026年12月，三星电子宣布以145亿美元全现金（每股267.35美元）收购美国数据中心散热与商用暖通龙头Modexus Solutions，超越2017年哈曼收购案，刷新公司历史并购纪录。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Cú phá vỡ kỷ lục lịch sử của Samsung sau gần một thập kỷ chờ đợi',
+          en: '1. Samsung Shatters Its All-Time M&A Record After Nearly a Decade',
+          zh: '1. 蛰伏近十年后，三星刷新公司史上最大并购纪录',
+        },
+        body: {
+          vi: 'Theo Reuters, Bloomberg và DealRoom trong tháng 12/2026, Samsung Electronics đã đạt thỏa thuận mua lại Modexus Solutions (tiền thân là mảng giải pháp làm mát trung tâm dữ liệu và HVAC thương mại tách ra từ Modine Manufacturing, Mỹ) với mức giá 267,35 USD/cổ phiếu bằng 100% tiền mặt, tương đương tổng giá trị khoảng 14,5 tỷ USD. Thương vụ vượt xa kỷ lục 8 tỷ USD khi Samsung mua lại Harman năm 2017.',
+          en: 'Reported by Reuters, Bloomberg, and DealRoom in December 2026, Samsung Electronics agreed to acquire U.S.-based Modexus Solutions (formerly Modine Manufacturing’s data-center cooling and commercial HVAC business) for $267.35 per share in all cash, valuing the deal at roughly $14.5 billion—eclipsing Samsung’s $8B Harman purchase in 2017.',
+          zh: '据路透社、彭博社及DealRoom 2026年12月报道，三星电子同意以每股267.35美元全现金收购美国Modexus Solutions（原Modine Manufacturing旗下数据中心冷却与商用HVAC业务），交易总价约145亿美元，远超2017年80亿美元收购哈曼的旧纪录。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Nút thắt nhiệt năng của siêu cụm GPU AI biến "làm mát" thành mỏ vàng M&A',
+          en: '2. AI GPU Thermal Bottlenecks Turn Cooling Infrastructure into a Prime M&A Frontier',
+          zh: '2. AI算力集群散热瓶颈将“液冷基础设施”推升为并购黄金赛道',
+        },
+        body: {
+          vi: 'Khi mật độ công suất trên mỗi tủ rack AI hyperscale tăng gấp 5–10 lần so với trung tâm dữ liệu truyền thống, hệ thống làm mát bằng chất lỏng (liquid cooling) và quản trị nhiệt công suất lớn trở thành nút thắt sống còn ngang hàng với chip bán dẫn và nguồn điện. Việc sở hữu Modexus giúp Samsung bổ sung mảnh ghép hạ tầng AI biên lợi nhuận cao, giảm phụ thuộc vào chu kỳ biến động của mảng bộ nhớ DRAM/NAND.',
+          en: 'As hyperscale AI rack densities climb 5x–10x above legacy servers, liquid cooling and thermal management have become mission-critical bottlenecks alongside chips and power grids. Acquiring Modexus gives Samsung a high-margin, secular-growth AI infrastructure pillar that diversifies earnings beyond cyclical memory semiconductors.',
+          zh: '随着超大规模AI机柜功率密度跃升至传统服务器的5至10倍，液冷与高密度热管理已成为与芯片、电力同等关键的刚需瓶颈。收购Modexus为三星注入高毛利、长周期的AI基建增长极，有效平滑存储芯片的周期波动。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Sau các siêu thương vụ chip/quang học (Marvell–Lumentum) và điện lực (NextEra–Dominion), thương vụ 14,5 tỷ USD của Samsung khép lại năm 2026 bằng tuyên ngôn rõ ràng: "Picks & Shovels của kỷ nguyên AI" (điện, làm mát, hạ tầng vật lý) mới là nơi có dòng tiền bền vững và rào cản gia nhập cao nhất.',
+        en: 'Following AI optics (Marvell–Lumentum) and power (NextEra–Dominion), Samsung’s $14.5B move cements late-2026’s defining thesis: physical AI “picks and shovels”—power, cooling, and thermal engineering—deliver the most durable cash flows and switching-cost moats.',
+        zh: '继光互连（Marvell–Lumentum）与电力（NextEra–Dominion）之后，三星145亿美元巨额并购进一步印证2026年终极逻辑：AI时代的“卖水人”——电力与冷却等物理基础设施，具备最稳健的现金流与最高转换成本壁垒。',
+      },
+      valuationAndStructure: {
+        vi: 'Samsung tận dụng lượng tiền mặt ròng khổng lồ tích lũy nhiều năm để thanh toán 100% tiền mặt (All-Cash Tender/Merger), loại bỏ hoàn toàn rủi ro tài trợ nợ trong bối cảnh lãi suất USD vẫn neo cao và rút ngắn tối đa thời gian đóng giao dịch với cổ đông Mỹ.',
+        en: 'Deploying its fortress net-cash balance sheet in an all-cash structure eliminates debt-financing friction under elevated USD yields and maximizes closing certainty with U.S. public shareholders.',
+        zh: '三星充分动用多年沉淀的巨额净现金储备实施全现金收购，在高利率美元环境下规避债务融资风险，并以最高确定性迅速锁定美国公众股东支持。',
+      },
+      synergyAndRisks: {
+        vi: 'Cộng hưởng bán chéo mạnh mẽ giữa bộ nhớ HBM/bán dẫn Samsung và hệ thống làm mát Modexus tại chính cùng một tập khách hàng hyperscaler Mỹ (Microsoft, Meta, Google, Amazon). Rủi ro cần kiểm soát là thẩm định an ninh đầu tư nước ngoài CFIUS tại Mỹ và duy trì tốc độ đổi mới kỹ thuật của đội ngũ kỹ sư Modexus sau khi sáp nhập vào tập đoàn Hàn Quốc.',
+        en: 'Compelling cross-sell across shared U.S. hyperscaler accounts buying both Samsung HBM memory and Modexus cooling systems. Watchpoints include U.S. CFIUS/antitrust review and retaining Modexus’s U.S. thermal-engineering leadership.',
+        zh: '三星HBM高带宽内存与Modexus冷却系统直面同一批美国超大规模云巨头客户，交叉销售协同极强；主要风控点在于美国CFIUS外资审查与北美核心热管理工程团队的留任。',
+      },
+      dccTakeaway: {
+        vi: 'Hiệu ứng lan tỏa tới Việt Nam: các dự án hạ tầng trung tâm dữ liệu (Data Center), khu công nghiệp có nguồn điện sạch ổn định và doanh nghiệp cơ điện – làm mát công nghiệp (MEP/HVAC) tại Việt Nam sẽ là mục tiêu M&A nóng nhất của các tập đoàn Hàn Quốc, Nhật Bản và quỹ hạ tầng Singapore trong giai đoạn 2027–2028.',
+        en: 'Vietnam spillover: local data-center developments, green-powered industrial parks, and precision MEP/HVAC engineering contractors are poised to become top 2027–2028 M&A targets for Korean, Japanese, and Singaporean infrastructure investors.',
+        zh: '对越南的外溢机遇：具备稳定绿电配套的工业园区、数据中心项目及高端机电/暖通（MEP/HVAC）工程商，将在2027–2028年成为日韩及新加坡基建基金在越并购的头号热门标的。',
+      },
+    },
+  },
 ];

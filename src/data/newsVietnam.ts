@@ -1303,4 +1303,86 @@ export const VIETNAM_NEWS_2026: NewsArticle[] = [
       },
     },
   },
+  {
+    id: 'vn-17',
+    slug: 'dien-dan-ma-viet-nam-2026-ncb-385-trieu-usd-lpbank-259-trieu-usd-tai-chinh-dan-dau-42-phan-tram',
+    region: 'vietnam',
+    category: 'banking_finance',
+    publishedDate: '2026-12-09',
+    readTimeMin: 6,
+    dealValue: '$644.2M Combined ($385.2M NCB + $259M LPB)',
+    acquirer: 'Domestic Strategic & Institutional Investors',
+    target: 'National Citizen Bank (NCB) & Loc Phat Vietnam Bank (LPBank)',
+    dealStatus: {
+      vi: 'Công bố tại Diễn đàn M&A Việt Nam lần 18 (12/2026)',
+      en: 'Disclosed at 18th Vietnam M&A Forum (Dec 2026)',
+      zh: '2026年12月第18届越南并购论坛披露',
+    },
+    officialSource: '18th Vietnam M&A Forum · VnEconomy · CafeF · VIR',
+    featured: true,
+    title: {
+      vi: 'Diễn đàn M&A Việt Nam lần 18 (12/2026): Thương vụ NCB (385,2 triệu USD) & LPBank (259 triệu USD) đưa Tài chính chiếm 42% thị trường',
+      en: '18th Vietnam M&A Forum (Dec 2026): NCB ($385.2M) & LPBank ($259M) Propel Financial Services to 42% of Vietnam M&A',
+      zh: '第18届越南并购论坛（2026年12月）：NCB（3.852亿美元）与LPBank（2.59亿美元）推动金融业占越南并购42%',
+    },
+    seoDescription: {
+      vi: 'Cập nhật số liệu Diễn đàn M&A Việt Nam lần thứ 18 tháng 12/2026: 158 thương vụ đạt 2,16 tỷ USD, quy mô trung bình tăng 79% lên 63,5 triệu USD, dẫn đầu bởi NCB và LPBank.',
+      en: 'Institutional breakdown of the 18th Vietnam M&A Forum (Dec 2026): $2.16B across 158 completed deals, average ticket surging 79% to $63.5M led by NCB ($385.2M) and LPBank ($259M).',
+      zh: '深度解读2026年12月第18届越南并购论坛核心数据：158宗交易总额21.6亿美元，单笔均额暴增79%至6350万美元，NCB与LPBank领跑金融赛道。',
+    },
+    seoKeywords: ['Diễn đàn M&A Việt Nam 2026', 'M&A ngân hàng 2026', 'NCB 385 triệu USD', 'LPBank 259 triệu USD', 'thị trường M&A Việt Nam'],
+    excerpt: {
+      vi: 'Dữ liệu công bố tại Diễn đàn M&A Việt Nam lần thứ 18 (đầu tháng 12/2026) cho thấy giá trị bình quân mỗi thương vụ tăng vọt 79% lên 63,5 triệu USD, với khối Tài chính – Ngân hàng chiếm tới 42% tổng giá trị nhờ hai thương vụ tại NCB và LPBank.',
+      en: 'Data unveiled at the 18th Vietnam M&A Forum in early December 2026 shows average deal size jumping 79% to $63.5M across 158 completed transactions ($2.16B), with banking deals at NCB and LPBank driving 42% of disclosed value.',
+      zh: '2026年12月初第18届越南并购论坛披露，前10个月完成158宗交易总额21.6亿美元，单笔均额同比跃升79%至6350万美元；NCB与LPBank大额注资带动金融业占比高达42%。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Bức tranh M&A Việt Nam 10 tháng 2026: Ít về số lượng, bứt phá về chất lượng',
+          en: '1. 10M 2026 Vietnam M&A Tally: Fewer Deals, 79% Larger Average Ticket Size',
+          zh: '1. 2026年前10个月越南并购全景：数量收敛但单笔规模大增79%',
+        },
+        body: {
+          vi: 'Theo báo cáo công bố tại Diễn đàn M&A Việt Nam lần thứ 18 (đầu tháng 12/2026) được VnEconomy, VIR và CafeF tổng hợp, 10 tháng đầu năm 2026 ghi nhận 158 thương vụ hoàn tất với tổng giá trị công bố 2,16 tỷ USD (chưa tính giao dịch tái cấu trúc nội bộ quy mô lớn của VinFast). Điểm nhấn mang tính bước ngoặt là giá trị bình quân mỗi thương vụ tăng mạnh 79%, từ 35,5 triệu USD năm 2025 lên 63,5 triệu USD năm 2026; đồng thời khối nhà đầu tư nội địa vươn lên dẫn dắt 52% tổng giá trị (~1,1 tỷ USD).',
+          en: 'Unveiled at the 18th Vietnam M&A Forum in early December 2026 (reported by VnEconomy, VIR, and CafeF), Vietnam recorded 158 completed transactions totaling $2.16B in disclosed value over 10M 2026 (excluding internal restructuring). Average deal size surged 79% YoY from $35.5M to $63.5M, while domestic acquirers took the lead with a 52% share (~$1.1B).',
+          zh: '据第18届越南并购论坛（VnEconomy、VIR、CafeF联合报道）数据，2026年前10个月越南共完成158宗并购交易，披露总额21.6亿美元（不含大型内部重组）。单笔平均交易额由2025年的3550万美元飙升79%至6350万美元，本土买方以52%（约11亿美元）的份额首次确立主导地位。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Tài chính – Ngân hàng chiếm 42% tổng giá trị nhờ NCB (385,2 triệu USD) và LPBank (259 triệu USD)',
+          en: '2. Financial Services Captures 42% Share Anchored by NCB ($385.2M) and LPBank ($259M)',
+          zh: '2. 金融业独占42%市场份额：NCB（3.852亿美元）与LPBank（2.59亿美元）居首',
+        },
+        body: {
+          vi: 'Bốn trụ cột Tài chính (42%), Bất động sản (17%), Y tế (13%) và Tiêu dùng thiết yếu (9%) chiếm hơn 81% tổng giá trị M&A toàn thị trường. Ba thương vụ lớn nhất thị trường đạt tổng cộng 939,5 triệu USD (~43% tổng giá trị công bố), bao gồm khoản đầu tư tăng vốn/tái cơ cấu tại Ngân hàng Quốc Dân NCB (385,2 triệu USD), Phát Đạt mua 35% Lotte Properties HCMC (295,3 triệu USD) và thương vụ vốn chiến lược tại Ngân hàng Lộc Phát LPBank (259 triệu USD).',
+          en: 'Four core sectors—Financial Services (42%), Real Estate (17%), Healthcare (13%), and Essential Consumer Goods (9%)—accounted for over 81% of disclosed value. The top three deals combined for $939.5M (43% of the market): NCB ($385.2M), Phat Dat’s 35% stake in Lotte Properties HCMC ($295.3M), and LPBank ($259M).',
+          zh: '金融（42%）、房地产（17%）、医疗健康（13%）与必需消费品（9%）四大支柱合计占披露总额的81%以上。前三大交易合计达9.395亿美元（占市场43%），分别为国民银行NCB（3.852亿美元）、发达地产收购乐天地产胡志明35%股权（2.953亿美元）及禄发银行LPBank战略增资（2.59亿美元）。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Mức tăng 79% của quy mô giao dịch bình quân khẳng định thị trường M&A Việt Nam cuối năm 2026 đã chuyển hẳn từ "lướt sóng tài sản nhỏ lẻ" sang "tái cấu trúc vốn cấp định chế", đặc biệt tại các ngân hàng thương mại cần củng cố hệ số an toàn vốn CAR theo Basel III.',
+        en: 'The 79% jump in average ticket size confirms Vietnam’s structural pivot from small opportunistic deals to institutional-scale capital injections—particularly across commercial banks strengthening Basel III CAR buffers.',
+        zh: '单笔均额暴增79%标志着越南并购已全面告别碎片化机会交易，迈向以商业银行补充巴塞尔协议III资本充足率（CAR）为核心的机构级资本重组阶段。',
+      },
+      valuationAndStructure: {
+        vi: 'Các thương vụ vốn ngân hàng như NCB và LPBank được cấu trúc chủ yếu qua phát hành cổ phần riêng lẻ (Private Placement) gắn với đề án tái cơ cấu được Ngân hàng Nhà nước phê duyệt, định giá xoay quanh 1,0x–1,6x P/B tùy chất lượng bảng cân đối và dư địa tăng trưởng tín dụng.',
+        en: 'Bank capital deals such as NCB and LPBank predominantly utilize SBV-approved private placements priced around 1.0x–1.6x P/B depending on asset-quality clean-up and credit-quota headroom.',
+        zh: 'NCB与LPBank等银行股权交易主要采用经越南央行核准的定向增发架构，估值围绕1.0x–1.6x市净率（P/B），取决于资产质量出清进度与信贷额度空间。',
+      },
+      synergyAndRisks: {
+        vi: 'Lợi thế lớn nhất là năng lực tài trợ chéo vào hệ sinh thái hạ tầng, bất động sản và bán lẻ của nhóm cổ đông chiến lược nội địa. Rủi ro trọng tâm nằm ở áp lực xử lý nợ xấu tồn đọng, kiểm soát chi phí vốn huy động và giới hạn sở hữu cổ đông liên quan theo Luật Các tổ chức tín dụng mới.',
+        en: 'Strategic domestic investors unlock cross-ecosystem financing synergies, while execution risks center on legacy NPL resolution, funding-cost discipline, and stricter related-party ownership caps under Vietnam’s amended Credit Institutions Law.',
+        zh: '本土战略股东可释放产融协同与生态授信优势；核心风控点在于历史不良资产处置节奏、资金成本控制及新《信用机构法》对关联股东持股比例的严格上限。',
+      },
+      dccTakeaway: {
+        vi: 'Bước sang năm 2027, các doanh nghiệp Việt Nam có quy mô giao dịch từ 30–150 triệu USD sở hữu báo cáo tài chính kiểm toán Big 4 và dòng tiền dương sẽ là tâm điểm của cả khối nội lẫn quỹ ngoại quay trở lại. DaiChungCapital trực tiếp tư vấn chuẩn hóa hồ sơ định giá, VDR và kết nối nhà đầu tư chiến lược cho giai đoạn bứt tốc 2027.',
+        en: 'Heading into 2027, $30M–$150M Vietnamese companies with Big 4-audited financials and positive cash flow will command peak competition from both domestic titans and returning foreign funds.',
+        zh: '迈向2027年，拥有四大审计财报与正向现金流、交易规模在3000万–1.5亿美元的越南企业将成为本土财团与回流外资竞逐的核心标的。',
+      },
+    },
+  },
 ];
