@@ -11,6 +11,7 @@ import { ContactAndFooter } from './components/ContactAndFooter';
 import { DealDetailModal } from './components/DealDetailModal';
 import { DeployMandateModal } from './components/DeployMandateModal';
 import { NewsSection } from './components/NewsSection';
+import { SubscribeSection } from './components/SubscribeSection';
 
 const STORAGE_LANG_KEY = 'dcc_lang_pref';
 const STORAGE_THEME_KEY = 'dcc_theme_pref';
@@ -219,6 +220,8 @@ export const App: React.FC = () => {
             />
           </>
         )}
+
+        <SubscribeSection lang={lang} />
 
         <ContactAndFooter
           lang={lang}
