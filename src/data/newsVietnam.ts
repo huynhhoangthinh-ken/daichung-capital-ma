@@ -2,6 +2,252 @@ import { NewsArticle } from '../types/ma';
 
 export const VIETNAM_NEWS_2026: NewsArticle[] = [
   {
+    id: 'vn-17',
+    slug: 'dien-dan-ma-viet-nam-lan-18-tong-gia-tri-2-16-ty-usd-quy-mo-thuong-vu-tang-79-phan-tram-2026',
+    region: 'vietnam',
+    category: 'banking_finance',
+    publishedDate: '2026-12-17',
+    readTimeMin: 6,
+    dealValue: '$2.16B (158 Deals)',
+    acquirer: 'Strategic Domestic & Regional Institutional Buyers',
+    target: 'Vietnam Financial Services, Real Estate, Healthcare & Consumer Leaders',
+    dealStatus: {
+      vi: 'Tổng kết Diễn đàn M&A 12/2026',
+      en: 'Vietnam M&A Forum 12/2026',
+      zh: '2026年12月越南并购论坛报告',
+    },
+    officialSource: 'Vietnam M&A Forum 18th · Tap Chi Kinh Te Tai Chinh · KPMG',
+    featured: true,
+    title: {
+      vi: 'Diễn đàn M&A Việt Nam lần thứ 18 (12/2026): Đạt 2,16 tỷ USD với 158 thương vụ, quy mô bình quân tăng vọt 79%',
+      en: '18th Vietnam M&A Forum (Dec 2026): $2.16B Across 158 Deals as Average Ticket Size Surges 79% to $63.5M',
+      zh: '第十八届越南并购论坛（2026年12月）：158宗交易达21.6亿美元，单笔平均规模飙升79%',
+    },
+    seoDescription: {
+      vi: 'Cập nhật số liệu chính thức từ Diễn đàn M&A Việt Nam lần thứ 18 (tháng 12/2026): 158 thương vụ, tổng giá trị 2,16 tỷ USD, quy mô bình quân đạt 63,5 triệu USD.',
+      en: 'Official recap of the 18th Vietnam M&A Forum (Dec 2026): 158 disclosed transactions totaling $2.16B with average deal size jumping 79% to $63.5M.',
+      zh: '第十八届越南并购论坛（2026年12月）权威数据解析：158宗交易总额超21.6亿美元，单笔均额跃升至6350万美元。',
+    },
+    seoKeywords: ['Diễn đàn M&A Việt Nam 2026', 'thị trường M&A tháng 12 2026', 'tổng giá trị M&A Việt Nam', 'DaiChungCapital'],
+    excerpt: {
+      vi: 'Số liệu công bố tại Diễn đàn M&A Việt Nam lần thứ 18 đầu tháng 12/2026 cho thấy thị trường chuyển mạnh sang chiến lược "chất lượng hơn số lượng": 158 thương vụ đạt hơn 2,16 tỷ USD, giá trị bình quân đạt 63,5 triệu USD/giao dịch.',
+      en: 'Figures unveiled at the 18th Vietnam M&A Forum in December 2026 confirm a decisive shift toward quality over quantity: 158 deals totaling $2.16B+ and average ticket size surging 79% to $63.5M.',
+      zh: '2026年12月初第十八届越南并购论坛数据显示，市场全面转向“重质不重量”：158宗交易总额超21.6亿美元，平均交易规模大增79%至6350万美元。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Chất lượng vượt số lượng: Quy mô bình quân tăng lên 63,5 triệu USD',
+          en: '1. Quality Over Quantity: Average Deal Value Hits $63.5M',
+          zh: '1. 质胜于量：单笔平均交易额升至6350万美元',
+        },
+        body: {
+          vi: 'Theo báo cáo cập nhật tại Diễn đàn M&A Việt Nam lần thứ 18 (tổ chức đầu tháng 12/2026), trong 10–11 tháng đầu năm 2026 thị trường ghi nhận khoảng 158 giao dịch với tổng giá trị công bố đạt hơn 2,16 tỷ USD. Điểm nhấn nổi bật là quy mô bình quân mỗi thương vụ tăng mạnh gần 79% lên mức khoảng 63,5 triệu USD, phản ánh xu hướng dòng vốn tập trung vào các thương vụ chiến lược quy mô lớn thay vì dàn trải.',
+          en: 'Data presented at the 18th Vietnam M&A Forum in early December 2026 recorded roughly 158 transactions exceeding $2.16 billion in disclosed value over the first 10–11 months of the year. Crucially, average deal size surged nearly 79% to ~$63.5 million, reflecting institutional buyers’ conviction in large-scale strategic platforms.',
+          zh: '据2026年12月初第十八届越南并购论坛披露的数据，前10至11个月共录得约158宗并购交易，已披露总额超21.6亿美元。其中单笔平均交易规模同比大增近79%至约6350万美元，凸显资金高度聚焦大型战略性标的。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Bốn nhóm ngành dẫn dắt thanh khoản M&A cuối 2026 – đầu 2027',
+          en: '2. Four Core Sectors Driving Late-2026 & 2027 Liquidity',
+          zh: '2. 2026年末至2027年初引领并购流动性的四大核心赛道',
+        },
+        body: {
+          vi: 'Dịch vụ tài chính – ngân hàng, bất động sản thương mại & khu công nghiệp, y tế và tiêu dùng thiết yếu tiếp tục dẫn đầu tỷ trọng giải ngân. Đặc biệt, sự kết hợp giữa nguồn vốn nội địa mạnh mẽ và các định chế tài chính khu vực (Singapore, Nhật Bản, Hàn Quốc) đang tạo nên cấu trúc đồng đầu tư linh hoạt cho các thương vụ trên 50 triệu USD.',
+          en: 'Financial services and banking, commercial and industrial real estate, healthcare, and essential consumer goods continued to dominate capital deployment. Pairing strong domestic balance sheets with regional institutions from Singapore, Japan, and Korea is defining the $50M+ co-investment playbook.',
+          zh: '金融银行、商业及工业地产、医疗健康与必选消费持续领跑资金投放。本土大型集团与新加坡、日本、韩国机构联合投资正成为5000万美元以上交易的主流架构。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Thị trường M&A Việt Nam cuối 2026 đã thoát khỏi giai đoạn thăm dò để bước vào chu kỳ tập trung tài sản lõi có quy mô lớn và tính minh bạch cao.',
+        en: 'Vietnam M&A in late 2026 has moved decisively past exploratory dealmaking into concentrated, institutional-grade platform acquisitions.',
+        zh: '2026年末越南并购市场已走出试探期，迈入聚焦大型核心资产与高透明度标的的新周期。',
+      },
+      valuationAndStructure: {
+        vi: 'Mức bình quân 63,5 triệu USD/thương vụ cho thấy bên mua sẵn sàng trả định giá hợp lý cho doanh nghiệp dẫn đầu thị phần, có dòng tiền EBITDA ổn định và quản trị chuẩn hóa.',
+        en: 'The $63.5M average ticket confirms buyers will pay fair multiples for market leaders with resilient EBITDA and audited governance.',
+        zh: '6350万美元的均额表明买方愿为具备稳健EBITDA与规范治理的行业龙头支付合理估值溢价。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro chính nằm ở độ trễ pháp lý thuế thoái vốn và ngưỡng thông báo tập trung kinh tế mới đòi hỏi chuẩn bị cấu trúc hợp đồng chặt chẽ.',
+        en: 'Primary execution risks center on capital-gains tax clarity and updated merger-control filing thresholds requiring tighter SPA structuring.',
+        zh: '主要交易风险在于跨境退出税收合规与新反垄断申报门槛，需在交易框架阶段即严谨设计。',
+      },
+      dccTakeaway: {
+        vi: 'Các bên bán tại Việt Nam muốn đón sóng giải ngân quý I/2027 cần hoàn thiện dữ liệu VDR và cấu trúc pháp lý ngay trong tháng 12/2026.',
+        en: 'Vietnamese sell-side sponsors targeting Q1 2027 closings should finalize audited VDR packages and regulatory pre-clearances this month.',
+        zh: '计划在2027年第一季度完成交割的越南卖方，应在本月内完成审计数据室（VDR）与合规预审准备。',
+      },
+    },
+  },
+  {
+    id: 'vn-18',
+    slug: 'ma-doanh-nghiep-sme-va-lan-song-kinh-te-ai-viet-nam-cuoi-2026',
+    region: 'vietnam',
+    category: 'tech_ai',
+    publishedDate: '2026-12-17',
+    readTimeMin: 6,
+    dealValue: '$5M – $35M / Deal',
+    acquirer: 'Regional Tech Consolidators & PE Growth Funds',
+    target: 'Digitized Vietnamese SMEs & B2B AI SaaS Platforms',
+    dealStatus: {
+      vi: 'Tái cấu trúc & Chuẩn hóa (12/2026)',
+      en: 'Active Consolidation (Dec 2026)',
+      zh: '活跃整合期（2026年12月）',
+    },
+    officialSource: 'IMD 2026 · VietnamPlus · BBW M&A Report',
+    featured: true,
+    title: {
+      vi: 'M&A Khối SME & Làn Sóng Kinh Tế AI Việt Nam Cuối 2026: Giải Bài Toán Khoảng Cách Định Giá',
+      en: 'SME M&A & Vietnam’s AI Economy Shift in Late 2026: Bridging the Valuation Gap via Digitalization',
+      zh: '2026年末越南中小企业并购与AI经济浪潮：以数字化破解估值分歧',
+    },
+    seoDescription: {
+      vi: 'Phân tích thực trạng M&A khối SME Việt Nam cuối 2026 ("bán nhiều, chốt ít") và cách số hóa quy trình, tích hợp AI giúp doanh nghiệp nâng định giá khi Việt Nam tăng 16 bậc IMD.',
+      en: 'Analyzing late-2026 SME M&A bottlenecks in Vietnam and how AI integration and data standardization narrow buyer-seller valuation gaps.',
+      zh: '解析2026年末越南中小企业并购“挂牌多、成交少”现状，以及如何通过AI与数据标准化弥合买卖双方估值落差。',
+    },
+    seoKeywords: ['M&A doanh nghiệp SME 2026', 'kinh tế AI Việt Nam', 'định giá doanh nghiệp M&A', 'chuyển đổi số SME 2026-2030'],
+    excerpt: {
+      vi: 'Việt Nam tăng 16 bậc năng lực số thế giới (hạng 37/70 IMD 2026), nhưng mảng M&A SME cuối năm vẫn rơi vào cảnh "bán nhiều, chốt ít" do thiếu chuẩn hóa dữ liệu và khoảng cách định giá.',
+      en: 'Despite Vietnam jumping 16 places to 37th in IMD’s 2026 Digital Competitiveness ranking, SME M&A faces a persistent valuation gap unless sellers standardize financial data and embed AI workflows.',
+      zh: '尽管越南在2026年IMD数字竞争力排名跃升16位至第37位，但中小企业并购仍面临数据不规范导致的估值分歧，数字化与AI改造成为破局关键。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Nghịch lý M&A khối SME cuối 2026: Nhiều bên muốn bán nhưng tỷ lệ chốt thấp',
+          en: '1. The SME M&A Paradox: High Supply, Low Conversion',
+          zh: '1. 中小企业并购悖论：卖方意愿强但成交率偏低',
+        },
+        body: {
+          vi: 'Báo cáo thị trường M&A doanh nghiệp vừa và nhỏ (SME) cuối năm 2026 cho thấy lượng chủ doanh nghiệp muốn gọi vốn chiến lược hoặc chuyển nhượng tăng cao trước áp lực biên lợi nhuận thu hẹp. Tuy nhiên, tỷ lệ chốt giao dịch vẫn thấp do khoảng cách định giá: bên bán kỳ vọng bội số cao nhưng hệ thống sổ sách rời rạc, chưa chuẩn hóa dữ liệu khách hàng.',
+          en: 'Late-2026 SME M&A trackers show rising sell-side supply as founders seek strategic exits amid margin compression. Yet closing rates remain subdued because sellers expect growth multiples while lacking clean ERP records, audited cohorts, and standardized governance.',
+          zh: '2026年末中小企业并购报告显示，利润率承压促使大量创始人寻求战略融资或退出，但因账目分散、客户数据未标准化，买卖双方估值预期落差导致成交率偏低。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Từ kinh tế số sang kinh tế AI: Tiêu chuẩn mới để lọt mắt xanh quỹ PE',
+          en: '2. From Digital to AI Economy: What PE Buyers Now Underwrite',
+          zh: '2. 从数字经济迈向AI经济：PE机构的新尽调标准',
+        },
+        body: {
+          vi: 'Khi Việt Nam tăng 16 bậc lên thứ 37/70 trên bảng xếp hạng năng lực số IMD 2026 và triển khai đề án hỗ trợ SME ứng dụng AI giai đoạn 2026–2030, các quỹ PE và tập đoàn mua lại ngày càng ưu tiên các doanh nghiệp có dữ liệu sạch, tự động hóa vận hành và giải pháp AI B2B sẵn có.',
+          en: 'Following Vietnam’s 16-spot leap to 37th in the 2026 IMD ranking and national 2026–2030 SME AI-adoption programs, PE sponsors increasingly pay premiums for targets with proprietary customer data and automated AI-driven B2B workflows.',
+          zh: '随着越南在IMD数字排名跃升至第37位及2026–2030年SME AI扶持计划推进，PE买方正优先青睐拥有干净数据资产与AI自动化能力的标的企业。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Chuẩn hóa dữ liệu tài chính và tích hợp AI vận hành không chỉ giúp SME tăng biên EBITDA trước khi bán mà còn trực tiếp nâng hệ số định giá EV/EBITDA thêm 1,5–2,5x.',
+        en: 'Data standardization and AI workflow integration expand pre-exit EBITDA margins while lifting EV/EBITDA valuation multiples by 1.5–2.5x.',
+        zh: '财务数据规范化与AI流程整合不仅提升卖方退出前EBITDA利润率，更可直接拉升1.5–2.5倍估值乘数。',
+      },
+      valuationAndStructure: {
+        vi: 'Cấu trúc giao dịch phù hợp cho SME cuối 2026 là thanh toán trước 60–70% kết hợp earn-out 18–24 tháng gắn với KPI doanh thu số hóa.',
+        en: 'Optimal late-2026 SME structures pair 60–70% upfront cash with 18–24 month earn-outs tied to audited EBITDA and digital KPIs.',
+        zh: '2026年末SME交易宜采用60%–70%首付现金加18–24个月数字化业绩对赌（Earn-out）结构。',
+      },
+      synergyAndRisks: {
+        vi: 'Rủi ro lớn nhất khi thẩm định SME Việt Nam là phụ thuộc quá mức vào cá nhân nhà sáng lập và rủi ro truy thu thuế quá khứ.',
+        en: 'Key diligence flags include founder-dependency risk and historical tax-compliance exposure.',
+        zh: '尽职调查的核心风险在于企业过度依赖创始人个人资源以及历史税务合规隐患。',
+      },
+      dccTakeaway: {
+        vi: 'Doanh nghiệp SME có doanh thu từ 5–30 triệu USD nên dành 3–6 tháng chuẩn hóa báo cáo kiểm toán và quy trình số trước khi mở phòng dữ liệu VDR.',
+        en: 'SMEs with $5M–$30M revenue should invest 3–6 months in audit cleanup and workflow digitalization before launching a formal VDR process.',
+        zh: '年营收500万–3000万美元的中小企业应在开启正式VDR前预留3–6个月完成审计梳理与流程数字化。',
+      },
+    },
+  },
+  {
+    id: 'vn-19',
+    slug: 'khung-phap-ly-va-thue-chuyen-nhuong-von-ma-viet-nam-giai-doan-2026-2027',
+    region: 'vietnam',
+    category: 'real_estate',
+    publishedDate: '2026-12-17',
+    readTimeMin: 6,
+    dealValue: 'Cross-Border Regulatory Focus',
+    acquirer: 'Foreign Institutional Investors & Domestic Sponsors',
+    target: 'Vietnam Cross-Border M&A & Project Transfer Structures',
+    dealStatus: {
+      vi: 'Cập nhật Pháp lý (12/2026)',
+      en: 'Regulatory Advisory (Dec 2026)',
+      zh: '合规指引（2026年12月）',
+    },
+    officialSource: 'Luat Dau Tu 2026 · IVLF Advisors · DaiChungCapital Research',
+    featured: false,
+    title: {
+      vi: 'Khung Pháp Lý & Thuế Thoái Vốn M&A Việt Nam 2026–2027: Những Điểm Chốt Bắt Buộc Từ Term Sheet',
+      en: 'Vietnam M&A Legal & Capital Gains Tax Updates 2026–2027: Critical Clauses From Term Sheet to Closing',
+      zh: '2026–2027年越南并购法规与外资退出税务新规：从条款清单到交割的核心风控',
+    },
+    seoDescription: {
+      vi: 'Cập nhật lưu ý pháp lý M&A Việt Nam cuối 2026 – 2027: Luật Đầu tư điều chỉnh, ngưỡng thông báo tập trung kinh tế và chính sách thuế thoái vốn cho nhà đầu tư ngoại.',
+      en: 'Practical legal briefing on late-2026 Investment Law adjustments, merger-control thresholds, and foreign capital-gains tax structuring in Vietnam M&A.',
+      zh: '深度解读2026年末越南投资法修订、经营者集中申报门槛与外资股权转让税务筹划要点。',
+    },
+    seoKeywords: ['pháp lý M&A Việt Nam 2026', 'thuế chuyển nhượng vốn M&A', 'tập trung kinh tế 2026', 'Luật Đầu tư M&A'],
+    excerpt: {
+      vi: 'Các điều chỉnh tại Luật Đầu tư, ngưỡng thông báo tập trung kinh tế và chính sách thuế đối với nhà đầu tư nước ngoài thoái vốn trong năm 2026 đòi hỏi cấu trúc Term Sheet và SPA chặt chẽ hơn bao giờ hết.',
+      en: 'Updated Investment Law provisions, merger-control notification thresholds, and foreign exit tax rules in 2026 require tighter term-sheet and SPA engineering to avoid closing delays.',
+      zh: '2026年越南投资法调整、反垄断申报标准及外资退出税收政策，要求并购双方在Term Sheet与SPA阶段即精密设计交易架构。',
+    },
+    sections: [
+      {
+        heading: {
+          vi: '1. Chuẩn bị kỹ ngưỡng thông báo tập trung kinh tế ngay từ bước Term Sheet',
+          en: '1. Pre-Clearing Merger Control Thresholds at Term-Sheet Stage',
+          zh: '1. 在Term Sheet阶段前置评估经营者集中申报门槛',
+        },
+        body: {
+          vi: 'Với quy mô bình quân mỗi thương vụ M&A tại Việt Nam tăng lên 63,5 triệu USD vào cuối 2026, rất nhiều giao dịch chạm ngưỡng doanh thu hoặc tổng tài sản phải thông báo tập trung kinh tế theo Luật Cạnh tranh. Việc đưa điều kiện tiên quyết (Conditions Precedent) và phân bổ thời gian phê duyệt hợp lý ngay từ Term Sheet giúp tránh tình trạng kéo dài thời gian đóng giao dịch (long-stop date).',
+          en: 'With average Vietnam deal size reaching $63.5M in late 2026, a larger share of transactions trigger statutory merger-control thresholds. Embedding realistic regulatory Conditions Precedent and long-stop timelines at the term-sheet stage prevents costly closing bottlenecks.',
+          zh: '随着2026年末越南单笔并购均额升至6350万美元，更多交易触发法定反垄断申报标准。在条款清单阶段即明确监管审批先决条件与交割截止日（Long-stop Date），可有效避免交割延误。',
+        },
+      },
+      {
+        heading: {
+          vi: '2. Tối ưu nghĩa vụ thuế thoái vốn và chuyển nhượng gián tiếp cho khối ngoại',
+          en: '2. Structuring Foreign Capital Gains & Indirect Transfer Tax',
+          zh: '2. 外资股权转让与间接转让税务合规筹划',
+        },
+        body: {
+          vi: 'Chính sách thuế đối với giao dịch chuyển nhượng vốn của nhà đầu tư nước ngoài trong năm 2026 được giám sát chặt chẽ hơn, đặc biệt với các thương vụ chuyển nhượng tài sản bất động sản và hạ tầng thông qua công ty mẹ ở nước ngoài. Các bên cần thống nhất rõ cơ chế khấu trừ tại nguồn và tài khoản ký quỹ (Escrow) để bảo vệ cả bên mua lẫn bên bán.',
+          en: 'Tax enforcement on foreign capital-gains transfers—including offshore holding restructurings of Vietnamese real estate and infrastructure assets—has tightened in 2026. Clear withholding mechanisms and escrow holdbacks are now standard market protection.',
+          zh: '2026年税务机关对涉越地产与基建资产的离岸间接股权转让监管趋严，在SPA中约定清晰的代扣代缴机制与共管账户（Escrow）已成为市场标配。',
+        },
+      },
+    ],
+    expertAnalysis: {
+      thesis: {
+        vi: 'Kỷ luật pháp lý và thuế ngay từ giai đoạn lập Term Sheet là yếu tố quyết định tốc độ giải ngân và tỷ suất sinh lời ròng (Net IRR) của thương vụ.',
+        en: 'Upfront legal and tax discipline at term-sheet stage directly protects deal certainty and net sponsor IRR.',
+        zh: '条款清单阶段的前置法律与税务设计直接决定了交易确定性与投资方净内部收益率（Net IRR）。',
+      },
+      valuationAndStructure: {
+        vi: 'Nên thiết lập Escrow 5–10% giá trị giao dịch trong 6–12 tháng hậu đóng giao dịch để xử lý các nghĩa vụ thuế phát sinh hoặc điều chỉnh vốn lưu động.',
+        en: 'Standard practice allocates 5–10% of deal proceeds into a 6–12 month escrow for tax-clearance and working-capital true-ups.',
+        zh: '建议预留5%–10%交易对价存入6–12个月共管账户，用于覆盖税务清算与营运资金调整。',
+      },
+      synergyAndRisks: {
+        vi: 'Chủ quan với giấy phép M&A approval (chấp thuận góp vốn/mua cổ phần) đối với ngành nghề có điều kiện có thể làm vô hiệu hóa tiến độ thanh toán.',
+        en: 'Overlooking M&A approval filings for conditional sectors can stall wire transfers and invalidate closing schedules.',
+        zh: '忽视限制类行业的M&A准入批文将直接阻塞跨境资金交割节奏。',
+      },
+      dccTakeaway: {
+        vi: 'DaiChungCapital đồng hành cùng đối tác từ khâu thiết kế cấu trúc sở hữu, rà soát thuế – pháp lý đến điều phối thủ tục cơ quan nhà nước tại Việt Nam.',
+        en: 'DaiChungCapital advises cross-border sponsors from initial holding structure and tax-legal diligence through regulatory closing in Vietnam.',
+        zh: 'DaiChungCapital全程协助跨境机构完成从交易架构设计、财税法尽调到越南监管审批落地的全流程闭环。',
+      },
+    },
+  },
+  {
     id: 'vn-14',
     slug: 'phat-dat-chi-295-trieu-usd-mua-35-phan-tram-lotte-properties-hcmc-thu-thiem-2026',
     region: 'vietnam',
